@@ -54,7 +54,7 @@
         "raw_ohlcv_file": "6488_環球晶_20261127_ohlcv.json",
         "chart_file": "6488_環球晶_Chart_20261127.png",
         "pdf_file": "6488_環球晶_PA_Analysis_20261127.pdf",
-        "last_tracker_update": "2026-12-02T08:11:41",
+        "last_tracker_update": "2026-12-03T08:12:39",
         "tracker_backfill_source": "GitHub",
         "tracker_backfill_version": "v7.25j1_ExecutionScheduleAndIdempotentBackfill"
     },
@@ -1399,15 +1399,15 @@
             "T+4": {
                 "prediction_price": null,
                 "prediction_direction": null,
-                "actual_date": null,
-                "actual_close": null,
-                "actual_direction": null,
-                "actual_source": null,
-                "actual_return_pct": null,
+                "actual_date": "2026-12-02",
+                "actual_close": 565.0,
+                "actual_direction": "Up",
+                "actual_source": "FUGLEAPI:6488",
+                "actual_return_pct": 9.07,
                 "price_error": null,
                 "price_error_pct": null,
                 "direction_hit": null,
-                "updated_at": null
+                "updated_at": "2026-12-03T08:12:39"
             },
             "T+5": {
                 "prediction_price": null,
@@ -1424,12 +1424,12 @@
             }
         },
         "summary": {
-            "available_count": 3,
+            "available_count": 4,
             "direction_hit_count": 0,
             "direction_hit_rate": null,
             "avg_abs_price_error_pct": null,
-            "observed_return_count": 3,
-            "avg_return_pct": 8.82,
+            "observed_return_count": 4,
+            "avg_return_pct": 8.88,
             "mfe_5d_pct": 19.31,
             "mae_5d_pct": -1.35
         },
@@ -1443,8 +1443,8 @@
             "fade_high_counterparty_flag": true,
             "status": "ready_for_aggregation",
             "purpose": "追蹤 breakout_follow_through_score 與 FadeBreakout + counterparty_profitability_score>=70 的 T+1~T+5 報酬 / MFE / MAE。",
-            "observed_return_count": 3,
-            "avg_return_pct": 8.82,
+            "observed_return_count": 4,
+            "avg_return_pct": 8.88,
             "mfe_5d_pct": 19.31,
             "mae_5d_pct": -1.35,
             "analysis_hint": "用於後續彙總比較 breakout_follow_through_score、FadeBreakout、counterparty_profitability_score>=70 之 T+1~T+5 平均報酬與最大回撤。"
@@ -1568,12 +1568,12 @@
             "target_review_trigger_reached": null,
             "target_review_action": null,
             "execution_priority": "actual_user_trade_over_non_lookahead_benchmark_open",
-            "future_ohlcv_observed_count": 3,
-            "eligible_execution_ohlcv_observed_count": 2,
-            "last_execution_backfill_at": "2026-12-02T08:11:41",
+            "future_ohlcv_observed_count": 4,
+            "eligible_execution_ohlcv_observed_count": 3,
+            "last_execution_backfill_at": "2026-12-03T08:12:39",
             "execution_pending_stage": "not_pending",
             "execution_pending_stage_description": "目前不是等待成交候選日行情的狀態。",
-            "cohort_observed_trading_days": 3,
+            "cohort_observed_trading_days": 4,
             "cohort_t1_t5_metrics": {
                 "T+1": {
                     "date": "2026-11-27",
@@ -1595,9 +1595,16 @@
                     "cumulative_mfe_pct": 19.305,
                     "cumulative_mae_pct": -2.5097,
                     "source": "FUGLEAPI:6488"
+                },
+                "T+4": {
+                    "date": "2026-12-02",
+                    "close_return_pct": 9.0734,
+                    "cumulative_mfe_pct": 23.9382,
+                    "cumulative_mae_pct": -2.5097,
+                    "source": "FUGLEAPI:6488"
                 }
             },
-            "cohort_mfe_5d_pct": 19.305,
+            "cohort_mfe_5d_pct": 23.9382,
             "cohort_mae_5d_pct": -2.5097,
             "pullback_zone_touch_status": "touched",
             "pullback_zone_first_touch_date": "2026-11-30",
@@ -1607,12 +1614,17 @@
                     "date": "2026-12-01",
                     "observation_return_pct": 15.1374,
                     "basis": "pullback_zone_reference_price_observation_only_no_fill_assumption"
+                },
+                "Touch+2": {
+                    "date": "2026-12-02",
+                    "observation_return_pct": 5.2632,
+                    "basis": "pullback_zone_reference_price_observation_only_no_fill_assumption"
                 }
             },
             "grouped_backtest_sample_interpretation": "僅作分組資料蒐集；任一cohort完成樣本少於30筆時，不得宣稱策略有效。",
-            "cohort_metrics_updated_at": "2026-12-02T08:11:41",
-            "observed_return_count": 3,
-            "avg_return_pct_after_decision": 8.82,
+            "cohort_metrics_updated_at": "2026-12-03T08:12:39",
+            "observed_return_count": 4,
+            "avg_return_pct_after_decision": 8.88,
             "mfe_5d_pct_after_decision": 19.31,
             "mae_5d_pct_after_decision": -1.35,
             "decision_delivery_date": "2026-11-30",
