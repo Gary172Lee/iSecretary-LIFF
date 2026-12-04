@@ -1,0 +1,373 @@
+{
+  "type": "USPreferredStockIntelligence",
+  "schema_version": "1.0-poc",
+  "producer": "ChatGPT scheduled task",
+  "purpose": "poc_only",
+  "production_eligible": false,
+  "run_id": "20261204_095521",
+  "generated_at_taipei": "2026-12-04T09:55:46+08:00",
+  "lookback_days": 14,
+  "window_start": "2026-11-20",
+  "window_end": "2026-12-03",
+  "window_timezone": "America/New_York",
+  "target_count": 6,
+  "search_coverage_status": "partial",
+  "targets": [
+    {
+      "ticker": "CTGG",
+      "security_identity": "Qwest Corp 6.500% Senior Notes due 2051; identity supplied, independent security verification pending",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "CTGG issuer IR SEC November 2026 quarterly results and credit events",
+          "channel": "official",
+          "status": "opened",
+          "source_urls": [
+            "https://ir.centurylink.com/news/news-details/2026/Lumen-Technologies-Reports-Solid-Third-Quarter-2026-Results-Strategic-Growth-and-Operating-Leverage-Gain-Momentum/default.aspx"
+          ]
+        },
+        {
+          "query": "CTGG issuer news November 20–December 3 2026",
+          "channel": "credible_news",
+          "status": "no_relevant_result",
+          "source_urls": []
+        }
+      ],
+      "events": [],
+      "metric_evidence": [
+        {
+          "metric_name": "FCF",
+          "metric_period": "2026Q3",
+          "value": -76,
+          "unit": "USD million",
+          "definition": "FCF excluding special items",
+          "security_scope": "Lumen consolidated parent",
+          "published_at": "2026-11-04",
+          "source_name": "Issuer IR",
+          "source_url": "https://ir.centurylink.com/news/news-details/2026/Lumen-Technologies-Reports-Solid-Third-Quarter-2026-Results-Strategic-Growth-and-Operating-Leverage-Gain-Momentum/default.aspx",
+          "evidence_summary": "第三季排除特殊項目自由現金流為負7600萬美元。",
+          "verification_status": "opened_verified"
+        },
+        {
+          "metric_name": "Liquidity",
+          "metric_period": "2026Q3",
+          "value": 978,
+          "unit": "USD million",
+          "definition": "cash and cash equivalents",
+          "security_scope": "Lumen consolidated parent",
+          "published_at": "2026-11-04",
+          "source_name": "Issuer IR",
+          "source_url": "https://ir.centurylink.com/news/news-details/2026/Lumen-Technologies-Reports-Solid-Third-Quarter-2026-Results-Strategic-Growth-and-Operating-Leverage-Gain-Momentum/default.aspx",
+          "evidence_summary": "期末現金及約當現金。",
+          "verification_status": "opened_verified"
+        }
+      ],
+      "missing_data": [
+        "Qwest/CTGG specific rating and debt",
+        "reported FCF",
+        "security identity independent verification",
+        "近期獨立新聞未取得"
+      ]
+    },
+    {
+      "ticker": "BHFAL",
+      "security_identity": "Brighthouse Financial 6.25% junior subordinated debentures due 2058",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "BHFAL issuer IR SEC November 2026 quarterly results and credit events",
+          "channel": "official",
+          "status": "opened",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000035/q32026bhfearningspressrele.htm"
+          ]
+        },
+        {
+          "query": "BHFAL issuer news November 20–December 3 2026",
+          "channel": "credible_news",
+          "status": "results_found",
+          "source_urls": [
+            "https://www.morningstar.com/news/business-wire/20261105250214/brighthouse-financial-announces-third-quarter-2026-results"
+          ]
+        }
+      ],
+      "events": [],
+      "metric_evidence": [
+        {
+          "metric_name": "RBC",
+          "metric_period": "2026Q3",
+          "value": {
+            "low": 415,
+            "high": 435
+          },
+          "unit": "%",
+          "definition": "estimated combined RBC",
+          "security_scope": "Brighthouse insurance group",
+          "published_at": "2026-11-05",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000035/q32026bhfearningspressrele.htm",
+          "evidence_summary": "初步估計資本比率。",
+          "verification_status": "opened_verified"
+        },
+        {
+          "metric_name": "Liquidity",
+          "metric_period": "2026Q3",
+          "value": 1000,
+          "unit": "USD million",
+          "definition": "holding company liquid assets",
+          "security_scope": "Brighthouse holding company",
+          "published_at": "2026-11-05",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000035/q32026bhfearningspressrele.htm",
+          "evidence_summary": "控股公司流動資產。",
+          "verification_status": "opened_verified"
+        },
+        {
+          "metric_name": "Merger",
+          "metric_period": "2026-11-05",
+          "value": null,
+          "unit": null,
+          "definition": "pending regulatory approval",
+          "security_scope": "Brighthouse holding company",
+          "published_at": "2026-11-05",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000035/q32026bhfearningspressrele.htm",
+          "evidence_summary": "11月5日公告預期無法在12月6日原截止日前完成合併，正討論延長；未確認後續進展。",
+          "verification_status": "opened_verified"
+        }
+      ],
+      "missing_data": [
+        "BHFAL actual interest payment",
+        "rating",
+        "latest merger extension",
+        "新聞轉載僅搜尋結果，未開啟"
+      ]
+    },
+    {
+      "ticker": "OPI",
+      "security_identity": "Office Properties Income Trust reorganized common shares",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "OPI issuer IR SEC November 2026 quarterly results and credit events",
+          "channel": "official",
+          "status": "opened",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000050/opi-20260930.htm"
+          ]
+        },
+        {
+          "query": "OPI issuer news November 20–December 3 2026",
+          "channel": "credible_news",
+          "status": "results_found",
+          "source_urls": [
+            "https://finance.yahoo.com/quote/OPI/news/"
+          ]
+        }
+      ],
+      "events": [],
+      "metric_evidence": [
+        {
+          "metric_name": "Occupancy",
+          "metric_period": "2026Q3",
+          "value": 80.7,
+          "unit": "%",
+          "definition": "all properties percent leased, not physical occupancy",
+          "security_scope": "OPI",
+          "published_at": "2026-11-09",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000050/opi-20260930.htm",
+          "evidence_summary": "全部物業出租率80.7%，可比物業88.8%。",
+          "verification_status": "opened_verified"
+        },
+        {
+          "metric_name": "Debt",
+          "metric_period": "2026-06-17",
+          "value": null,
+          "unit": null,
+          "definition": "Chapter 11 exit financing background",
+          "security_scope": "OPI",
+          "published_at": "2026-11-09",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000050/opi-20260930.htm",
+          "evidence_summary": "6月17日完成重整，部分案件仍處理債權；曾發行4.2億美元2031及3.85億美元2029有擔保退出債券，不代表目前餘額。",
+          "verification_status": "opened_verified"
+        }
+      ],
+      "missing_data": [
+        "current debt balance",
+        "liquidity",
+        "AFFO",
+        "近期新聞未開啟"
+      ]
+    },
+    {
+      "ticker": "AXS-E",
+      "security_identity": "AXIS Capital 5.50% Series E depositary preferred shares",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "AXS-E issuer IR SEC November 2026 quarterly results and credit events",
+          "channel": "official",
+          "status": "opened",
+          "source_urls": [
+            "https://investor.axiscapital.com/investors/press-releases/news-details/2026/AXIS-Capital-Reports-Third-Quarter-Net-Income-Available-to-Common-Shareholders-of-202-Million-or-2-75-per-Diluted-Common-Share-and-Operating-Income-of-229-Million-or-3-12-per-Diluted-Common-Share/default.aspx"
+          ]
+        },
+        {
+          "query": "AXS-E issuer news November 20–December 3 2026",
+          "channel": "credible_news",
+          "status": "no_relevant_result",
+          "source_urls": []
+        }
+      ],
+      "events": [],
+      "metric_evidence": [
+        {
+          "metric_name": "Combined",
+          "metric_period": "2026Q3",
+          "value": 94,
+          "unit": "%",
+          "definition": "consolidated combined ratio",
+          "security_scope": "AXIS Capital consolidated",
+          "published_at": "2026-10-28",
+          "source_name": "Issuer IR",
+          "source_url": "https://investor.axiscapital.com/investors/press-releases/news-details/2026/AXIS-Capital-Reports-Third-Quarter-Net-Income-Available-to-Common-Shareholders-of-202-Million-or-2-75-per-Diluted-Common-Share-and-Operating-Income-of-229-Million-or-3-12-per-Diluted-Common-Share/default.aspx",
+          "evidence_summary": "第三季綜合率94%。",
+          "verification_status": "opened_verified"
+        },
+        {
+          "metric_name": "CatLoss",
+          "metric_period": "2026Q3",
+          "value": 75,
+          "unit": "USD million",
+          "definition": "pre-tax catastrophe and weather losses net of reinsurance",
+          "security_scope": "AXIS Capital consolidated",
+          "published_at": "2026-10-28",
+          "source_name": "Issuer IR",
+          "source_url": "https://investor.axiscapital.com/investors/press-releases/news-details/2026/AXIS-Capital-Reports-Third-Quarter-Net-Income-Available-to-Common-Shareholders-of-202-Million-or-2-75-per-Diluted-Common-Share-and-Operating-Income-of-229-Million-or-3-12-per-Diluted-Common-Share/default.aspx",
+          "evidence_summary": "第三季稅前再保後災害及天候損失7500萬美元。",
+          "verification_status": "opened_verified"
+        }
+      ],
+      "missing_data": [
+        "Series E dividend confirmation",
+        "近期獨立新聞未取得"
+      ]
+    },
+    {
+      "ticker": "F-B",
+      "security_identity": "Ford Motor 6.20% notes due 2059",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "F-B issuer IR SEC November 2026 quarterly results and credit events",
+          "channel": "official",
+          "status": "opened",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/exhibit99tooctober282026.htm",
+            "https://www.shareholder.ford.com/Home/default.aspx"
+          ]
+        },
+        {
+          "query": "F-B issuer news November 20–December 3 2026",
+          "channel": "credible_news",
+          "status": "results_found",
+          "source_urls": [
+            "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "event_date": "2026-12-02",
+          "published_at": "2026-12-02",
+          "retrieved_at": "2026-12-04T09:55:46+08:00",
+          "source_name": "Reuters",
+          "source_url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
+          "headline": "Ford擴大SUV排氣系統召回",
+          "evidence_summary": "全球約80萬輛Bronco Sport及Escape涉及一氧化碳進入車室風險；財務影響尚未量化。",
+          "security_scope": "Ford Motor issuer",
+          "verification_status": "opened_verified"
+        }
+      ],
+      "metric_evidence": [
+        {
+          "metric_name": "FCF",
+          "metric_period": "2026Q3",
+          "value": 4700,
+          "unit": "USD million",
+          "definition": "company adjusted free cash flow",
+          "security_scope": "Ford Motor consolidated",
+          "published_at": "2026-10-28",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/exhibit99tooctober282026.htm",
+          "evidence_summary": "第三季調整後自由現金流47億美元，非reported FCF。",
+          "verification_status": "opened_verified"
+        }
+      ],
+      "missing_data": [
+        "reported FCF",
+        "Ford Credit delinquency",
+        "rating",
+        "recall cost not quantified"
+      ]
+    },
+    {
+      "ticker": "UZD",
+      "security_identity": "Array Digital Infrastructure 6.25% Senior Notes due 2069; SEC 8-K confirms UZD NYSE",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "UZD issuer IR SEC November 2026 quarterly results and credit events",
+          "channel": "official",
+          "status": "opened",
+          "source_urls": [
+            "https://investors.arrayinc.com/news/news-details/2026/Array-reports-third-quarter-2026-results/default.aspx",
+            "https://www.sec.gov/Archives/edgar/data/821130/000082113026000051/ad-20261106.htm"
+          ]
+        },
+        {
+          "query": "UZD issuer news November 20–December 3 2026",
+          "channel": "credible_news",
+          "status": "no_relevant_result",
+          "source_urls": []
+        }
+      ],
+      "events": [],
+      "metric_evidence": [
+        {
+          "metric_name": "Issuer",
+          "metric_period": "2026-11-06",
+          "value": "Array Digital Infrastructure",
+          "unit": null,
+          "definition": "SEC registered security UZD",
+          "security_scope": "original UZD",
+          "published_at": "2026-11-06",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000051/ad-20261106.htm",
+          "evidence_summary": "SEC封面列示UZD為2069年到期6.25%債券，非T-Mobile新債。",
+          "verification_status": "opened_verified"
+        },
+        {
+          "metric_name": "AssetSale",
+          "metric_period": "2026Q3",
+          "value": 30,
+          "unit": "USD million approximately",
+          "definition": "remaining T-Mobile spectrum transactions",
+          "security_scope": "Array issuer",
+          "published_at": "2026-11-06",
+          "source_name": "Issuer IR",
+          "source_url": "https://investors.arrayinc.com/news/news-details/2026/Array-reports-third-quarter-2026-results/default.aspx",
+          "evidence_summary": "剩餘約3000萬美元頻譜交易已於10月獲監管批准，仍待交割條件。",
+          "verification_status": "opened_verified"
+        }
+      ],
+      "missing_data": [
+        "redemption status",
+        "exchange participation and outstanding original notes",
+        "近期獨立新聞未取得"
+      ]
+    }
+  ]
+}
