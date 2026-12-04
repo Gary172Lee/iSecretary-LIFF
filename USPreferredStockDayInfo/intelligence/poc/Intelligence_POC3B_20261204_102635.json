@@ -1,0 +1,1396 @@
+{
+  "type": "USPreferredStockIntelligence",
+  "schema_version": "1.0-poc3",
+  "producer": "ChatGPT interactive POC-3B retry",
+  "execution_mode": "interactive",
+  "purpose": "poc_only",
+  "production_eligible": false,
+  "run_id": "20261204_102635",
+  "started_at_taipei": "2026-12-04T10:26:35+08:00",
+  "generated_at_taipei": "2026-12-04T10:27:45+08:00",
+  "lookback_days": 14,
+  "window_start": "2026-11-20",
+  "window_end": "2026-12-03",
+  "window_timezone": "America/New_York",
+  "target_count": 6,
+  "profile_path": "USPreferredStockDayInfo/intelligence/poc/intelligence_search_profile_poc3_v1.0.0.json",
+  "profile_blob_sha": "12e19ea7acbe26a06c043fd94f84ff6e6a5b95df",
+  "profile_version": "1.0.0",
+  "baseline_snapshot_blob_sha": "fd15c8f344abcc7268b9412d047d3c6f2a39190f",
+  "search_coverage_status": "partial",
+  "search_coverage": {
+    "templates_planned": 24,
+    "templates_executed": 24,
+    "queries_executed": 33,
+    "queries_failed": null,
+    "templates_not_run": 0,
+    "search_batches_succeeded": 5,
+    "search_batches_failed": 0,
+    "query_failure_note": "批次回傳無逐查詢成功/失敗細項；不得用0代替未知。"
+  },
+  "core_metric_coverage": {
+    "required": 22,
+    "opened_verified": 9,
+    "contract_only": 2,
+    "search_excerpt_only": 6,
+    "prior_snapshot_only": 0,
+    "missing": 5
+  },
+  "source_open_coverage": {
+    "unique_urls_attempted": 29,
+    "unique_urls_opened_relevant_body": 9,
+    "unique_urls_failed_or_irrelevant": 20,
+    "unique_urls_not_opened": 5,
+    "denominator_note": "僅保存本輪實際開啟的29個唯一URL及5個選定未開啟結果；不是整個批次搜尋結果的全部URL。"
+  },
+  "targets": [
+    {
+      "ticker": "CTGG",
+      "security_identity": "Qwest Corporation 6.500% Senior Notes due 2051, Lumen guarantor; CTGG Nasdaq",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "Qwest Corporation CTGG 6.500% 2051 Lumen 10-Q Nasdaq debt ratings",
+          "channel": "official_or_targeted",
+          "template_index": 1,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Lumen quarterly free cash flow including and excluding special items reconciliation 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 2,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Qwest unsecured notes outstanding principal maturity liquidity rating agency 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 3,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Lumen Qwest CTGG refinancing default redemption credit news 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 4,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Reuters Lumen Qwest credit refinancing November 20 December 3 2026",
+          "channel": "credible_news",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 4,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Qwest Corporation Nasdaq CTGG October 6 2026 Qwest 10-Q ratings Lumen September 30",
+          "channel": "official_or_targeted",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 5,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        }
+      ],
+      "selected_sources": [
+        {
+          "source_id": "c1",
+          "ticker": "CTGG",
+          "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000071/lumnq320268-kexhibit991.htm",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "c2",
+          "ticker": "CTGG",
+          "url": "https://ir.lumen.com/financials/quarterly-results/",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "c3",
+          "ticker": "CTGG",
+          "url": "https://s21.q4cdn.com/756714007/files/doc_earnings/2026/q3/earnings-result/LUMN-Q3-2026-8-K-Exhibit-99-1_02-03-26.pdf#page=16",
+          "status": "opened_relevant_body",
+          "reason": "PDF正文及FCF調節表成功；第16頁截圖失敗",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "c4",
+          "ticker": "CTGG",
+          "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000073/lumn-20260930.htm",
+          "status": "blocked",
+          "reason": "open: internal error; snippet confirms Nasdaq transfer",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        }
+      ],
+      "events": [],
+      "background": [],
+      "metric_evidence": [
+        {
+          "evidence_id": "C01",
+          "metric_name": "FCF",
+          "metric_period": "2026Q3",
+          "value": -354,
+          "unit": "USD million",
+          "definition": "FCF including special items",
+          "security_scope": "Lumen consolidated guarantor",
+          "published_at": "2026-11-04",
+          "source_name": "Issuer IR",
+          "source_url": "https://s21.q4cdn.com/756714007/files/doc_earnings/2026/q3/earnings-result/LUMN-Q3-2026-8-K-Exhibit-99-1_02-03-26.pdf#page=16",
+          "evidence_summary": "營業現金流518M減資本支出872M；非Qwest個別。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "financial_period",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 16 Non-GAAP Cash Flow Reconciliation"
+        },
+        {
+          "evidence_id": "C02",
+          "metric_name": "FCF",
+          "metric_period": "2026Q3",
+          "value": -76,
+          "unit": "USD million",
+          "definition": "FCF excluding special items",
+          "security_scope": "Lumen consolidated guarantor",
+          "published_at": "2026-11-04",
+          "source_name": "Issuer IR",
+          "source_url": "https://s21.q4cdn.com/756714007/files/doc_earnings/2026/q3/earnings-result/LUMN-Q3-2026-8-K-Exhibit-99-1_02-03-26.pdf#page=16",
+          "evidence_summary": "排除特殊項目FCF負76M；不可與C01混用。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "financial_period",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 16"
+        }
+      ],
+      "core_metric_status": [
+        {
+          "metric_name": "FCF",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "C01",
+            "C02"
+          ],
+          "remaining_gap": "已核實保證人Lumen的FCF；Qwest個別仍缺"
+        },
+        {
+          "metric_name": "Rating",
+          "status": "missing",
+          "evidence_refs": [],
+          "remaining_gap": "未取得適用Qwest評等"
+        },
+        {
+          "metric_name": "Debt",
+          "status": "missing",
+          "evidence_refs": [],
+          "remaining_gap": "未取得Qwest單獨債務餘額"
+        }
+      ],
+      "missing_data": [
+        "已核實保證人Lumen的FCF；Qwest個別仍缺",
+        "未取得適用Qwest評等",
+        "未取得Qwest單獨債務餘額"
+      ]
+    },
+    {
+      "ticker": "BHFAL",
+      "security_identity": "Brighthouse Financial Inc 6.250% junior subordinated debentures due 2058",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "Brighthouse BHFAL 6.25% 2058 actual interest payment trustee deferral notice",
+          "channel": "official_or_targeted",
+          "template_index": 1,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Brighthouse Financial SEC 10-Q RBC combined estimate holding company liquid assets 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 2,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Brighthouse Financial Aquarian merger outside date amendment regulatory approval 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 3,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Brighthouse Financial Fitch AM Best Moody S&P junior subordinated rating watch 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 4,
+          "status": "executed",
+          "batch_id": 1,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Reuters Brighthouse Aquarian merger November 20 December 3 2026",
+          "channel": "credible_news",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 4,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        }
+      ],
+      "selected_sources": [
+        {
+          "source_id": "b1",
+          "ticker": "BHFAL",
+          "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000035/q32026bhfearningspressrele.htm",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "b2",
+          "ticker": "BHFAL",
+          "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504024000007/bhf-12312023xex420.htm",
+          "status": "opened_relevant_body",
+          "reason": "2058 debentures terms lines 624-685",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "b3",
+          "ticker": "BHFAL",
+          "url": "https://www.morningstar.com/news/business-wire/20261105250214/brighthouse-financial-announces-third-quarter-2026-results",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "b4",
+          "ticker": "BHFAL",
+          "url": "https://investor.brighthousefinancial.com/financial-ratings",
+          "status": "opened_relevant_body",
+          "reason": "Insurer ratings table lines 54-64; no issue rating; cached body differs from search excerpt",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "b5",
+          "ticker": "BHFAL",
+          "url": "https://brighthousefinancial.gcs-web.com/static-files/5946feba-7dbb-41d1-a2d3-67ac126004cb#page=5",
+          "status": "opened_relevant_body",
+          "reason": "PDF正文第5-6頁；第5頁截圖失敗",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        }
+      ],
+      "events": [],
+      "background": [],
+      "metric_evidence": [
+        {
+          "evidence_id": "B01",
+          "metric_name": "Interest",
+          "metric_period": "contract terms",
+          "value": 6.25,
+          "unit": "% annual",
+          "definition": "quarterly coupon March/June/September/December 15; conditional deferral up to five years",
+          "security_scope": "BHFAL debentures",
+          "published_at": null,
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504024000007/bhf-12312023xex420.htm",
+          "evidence_summary": "契約付息日期及遞延權，實付仍未知。",
+          "verification_status": "contract_only",
+          "score_eligible": false,
+          "evidence_kind": "contract",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "lines 671-685"
+        },
+        {
+          "evidence_id": "B02",
+          "metric_name": "RBC",
+          "metric_period": "2026Q3",
+          "value": {
+            "low": 415,
+            "high": 435
+          },
+          "unit": "%",
+          "definition": "preliminary estimated combined RBC",
+          "security_scope": "Brighthouse combined insurance subsidiaries",
+          "published_at": "2026-11-05",
+          "source_name": "Issuer IR",
+          "source_url": "https://brighthousefinancial.gcs-web.com/static-files/5946feba-7dbb-41d1-a2d3-67ac126004cb#page=5",
+          "evidence_summary": "第三季初步估計415–435%。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "financial_period",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 5"
+        },
+        {
+          "evidence_id": "B03",
+          "metric_name": "Liquidity",
+          "metric_period": "2026Q3",
+          "value": 1000,
+          "unit": "USD million",
+          "definition": "liquid assets excluding pledged or committed assets",
+          "security_scope": "Brighthouse holding company group",
+          "published_at": "2026-11-05",
+          "source_name": "Issuer IR",
+          "source_url": "https://brighthousefinancial.gcs-web.com/static-files/5946feba-7dbb-41d1-a2d3-67ac126004cb#page=5",
+          "evidence_summary": "控股公司群組流動資產10億美元。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "financial_period",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 5 and glossary"
+        },
+        {
+          "evidence_id": "B04",
+          "metric_name": "Merger",
+          "metric_period": "2026-11-05",
+          "value": null,
+          "unit": null,
+          "definition": "merger regulatory approval and outside date as disclosed",
+          "security_scope": "Brighthouse Financial",
+          "published_at": "2026-11-05",
+          "source_name": "Issuer IR",
+          "source_url": "https://brighthousefinancial.gcs-web.com/static-files/5946feba-7dbb-41d1-a2d3-67ac126004cb#page=5",
+          "evidence_summary": "原截止日12/06，11/05表示預期無法如期完成，討論延長，未證實之後協議或交割。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "dated_status",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 6"
+        }
+      ],
+      "core_metric_status": [
+        {
+          "metric_name": "Interest",
+          "status": "contract_only",
+          "evidence_refs": [
+            "B01"
+          ],
+          "remaining_gap": "實際付息與遞延狀態未確認"
+        },
+        {
+          "metric_name": "RBC",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "B02"
+          ],
+          "remaining_gap": "初步估計非最終值"
+        },
+        {
+          "metric_name": "Liquidity",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "B03"
+          ],
+          "remaining_gap": "截至Q3"
+        },
+        {
+          "metric_name": "Rating",
+          "status": "missing",
+          "evidence_refs": [],
+          "remaining_gap": "保險子公司信評表不能當BHFAL單券評等"
+        },
+        {
+          "metric_name": "Merger",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "B04"
+          ],
+          "remaining_gap": "11/05狀態；最新延期或交割仍缺"
+        }
+      ],
+      "missing_data": [
+        "實際付息與遞延狀態未確認",
+        "初步估計非最終值",
+        "截至Q3",
+        "保險子公司信評表不能當BHFAL單券評等",
+        "11/05狀態；最新延期或交割仍缺"
+      ]
+    },
+    {
+      "ticker": "OPI",
+      "security_identity": "Office Properties Income Trust reorganized common shares Nasdaq OPI",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "Office Properties Income Trust SEC 10-Q debt principal carrying amount cash restricted cash September 30 2026",
+          "channel": "official_or_targeted",
+          "template_index": 1,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Office Properties Income Trust quarterly supplemental AFFO adjusted funds from operations definition 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 2,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Office Properties Income Trust bankruptcy emergence debt redemption property sales leasing 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 3,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Office Properties Income Trust all properties percent leased comparable properties occupancy 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 4,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Office Properties Income Trust news debt property sale November 20 December 3 2026",
+          "channel": "credible_news",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 4,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Office Properties Income Trust November 9 2026 Q3 2026 supplemental information pdf 60.643 80.7 percent leased",
+          "channel": "official_or_targeted",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 5,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        }
+      ],
+      "selected_sources": [
+        {
+          "source_id": "o1",
+          "ticker": "OPI",
+          "url": "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000050/opi-20260930.htm",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "o2",
+          "ticker": "OPI",
+          "url": "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000048/exhibit992opiq32026earni.htm",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "o3",
+          "ticker": "OPI",
+          "url": "https://www.companiesmarketcap.com/office-properties-income-trust/sec-reports-10q/0001456772-26-000050/",
+          "status": "blocked",
+          "reason": "open: internal error; snippet percent leased",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "o4",
+          "ticker": "OPI",
+          "url": "https://www.opireit.com/investors/news/news-release-details/2026/Office-Properties-Income-Trust-Announces-Third-Quarter-2026-Results/default.aspx",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "o5",
+          "ticker": "OPI",
+          "url": "https://www.stocktitan.net/sec-filings/OPI/10-q.html",
+          "status": "not_opened",
+          "reason": "selected result snippet only",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "o6",
+          "ticker": "OPI",
+          "url": "https://www.stocktitan.net/sec-filings/OPI/8-k-office-properties-income-trust-reports-material-event-f8d05b2a2f02.html",
+          "status": "not_opened",
+          "reason": "selected result snippet only, CAD/FFO not AFFO",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        }
+      ],
+      "events": [],
+      "background": [],
+      "metric_evidence": [
+        {
+          "evidence_id": "O01",
+          "metric_name": "Liquidity",
+          "metric_period": "2026-09-30",
+          "value": 60.643,
+          "unit": "USD million",
+          "definition": "cash and cash equivalents",
+          "security_scope": "OPI successor",
+          "published_at": null,
+          "source_name": "StockTitan filing index",
+          "source_url": "https://www.stocktitan.net/sec-filings/OPI/10-q.html",
+          "evidence_summary": "搜尋摘要候選；不代表全數可動用流動性。",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_kind": "financial_candidate",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "not_opened",
+          "source_locator": null
+        },
+        {
+          "evidence_id": "O02",
+          "metric_name": "Debt",
+          "metric_period": "2026-09-30",
+          "value": 1619.058,
+          "unit": "USD million",
+          "definition": "secured debt net carrying amount",
+          "security_scope": "OPI successor",
+          "published_at": null,
+          "source_name": "StockTitan filing index",
+          "source_url": "https://www.stocktitan.net/sec-filings/OPI/10-q.html",
+          "evidence_summary": "帳面淨額，不是本金；正文未開啟。",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_kind": "financial_candidate",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "not_opened",
+          "source_locator": null
+        },
+        {
+          "evidence_id": "O03",
+          "metric_name": "Occupancy",
+          "metric_period": "2026-09-30",
+          "value": 80.7,
+          "unit": "%",
+          "definition": "percent leased",
+          "security_scope": "OPI all properties",
+          "published_at": null,
+          "source_name": "CompaniesMarketCap filing mirror",
+          "source_url": "https://www.companiesmarketcap.com/office-properties-income-trust/sec-reports-10q/0001456772-26-000050/",
+          "evidence_summary": "全部物業出租率；非實體入住率，正文未開啟。",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_kind": "financial_candidate",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "blocked",
+          "source_locator": null
+        }
+      ],
+      "core_metric_status": [
+        {
+          "metric_name": "Liquidity",
+          "status": "search_excerpt_only",
+          "evidence_refs": [
+            "O01"
+          ],
+          "remaining_gap": "現金候選；可用流動性未知"
+        },
+        {
+          "metric_name": "Debt",
+          "status": "search_excerpt_only",
+          "evidence_refs": [
+            "O02"
+          ],
+          "remaining_gap": "本金與後續贖回餘額待核實"
+        },
+        {
+          "metric_name": "AFFO",
+          "status": "missing",
+          "evidence_refs": [],
+          "remaining_gap": "未找到明確AFFO，不能使用FFO或CAD替代"
+        },
+        {
+          "metric_name": "Occupancy",
+          "status": "search_excerpt_only",
+          "evidence_refs": [
+            "O03"
+          ],
+          "remaining_gap": "正文未開啟"
+        }
+      ],
+      "missing_data": [
+        "現金候選；可用流動性未知",
+        "本金與後續贖回餘額待核實",
+        "未找到明確AFFO，不能使用FFO或CAD替代",
+        "正文未開啟"
+      ]
+    },
+    {
+      "ticker": "AXS-E",
+      "security_identity": "AXIS Capital 5.50% Series E depositary preferred shares",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "AXIS Capital Series E 5.50% preferred depositary share quarterly dividend declared payable 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 1,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "AXIS Capital dividend history Series E record payment date latest",
+          "channel": "official_or_targeted",
+          "template_index": 2,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "AXIS Capital quarterly combined ratio catastrophe weather losses net reinsurance 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 3,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "AXIS Capital rating catastrophe losses capital preferred dividend news 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 4,
+          "status": "executed",
+          "batch_id": 2,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "AXIS Capital insurance preferred dividend rating news November 20 December 3 2026",
+          "channel": "credible_news",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 4,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        }
+      ],
+      "selected_sources": [
+        {
+          "source_id": "a1",
+          "ticker": "AXS-E",
+          "url": "https://investor.axiscapital.com/investors/press-releases/news-details/2026/Axis-Capital-Declares-Quarterly-Dividends-ac2d017cd/default.aspx",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "a2",
+          "ticker": "AXS-E",
+          "url": "https://companiesmarketcap.com/axis-capital/sec-reports-10q/0001214816-26-000215/",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "a3",
+          "ticker": "AXS-E",
+          "url": "https://s206.q4cdn.com/365175465/files/content_files/Q3-2026-Press-Release-FINAL-10-28-26.pdf#page=3",
+          "status": "opened_relevant_body",
+          "reason": "PDF consolidated underwriting正文；第3頁截圖失敗",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "a4",
+          "ticker": "AXS-E",
+          "url": "https://investor.axiscapital.com/investors/stock-information/dividend-history/default.aspx",
+          "status": "not_opened",
+          "reason": "selected result, not opened",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        }
+      ],
+      "events": [],
+      "background": [],
+      "metric_evidence": [
+        {
+          "evidence_id": "A01",
+          "metric_name": "Dividend",
+          "metric_period": "2026-09-16",
+          "value": 0.34375,
+          "unit": "USD per depositary share",
+          "definition": "declared dividend scheduled 2026-10-15",
+          "security_scope": "Series E depositary shares",
+          "published_at": "2026-09-16",
+          "source_name": "Issuer IR",
+          "source_url": "https://investor.axiscapital.com/investors/press-releases/news-details/2026/Axis-Capital-Declares-Quarterly-Dividends-ac2d017cd/default.aspx",
+          "evidence_summary": "搜尋摘要列示宣告及預定支付，非實付。",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_kind": "dividend_candidate",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "blocked",
+          "source_locator": null
+        },
+        {
+          "evidence_id": "A02",
+          "metric_name": "Combined",
+          "metric_period": "2026Q3",
+          "value": 94,
+          "unit": "%",
+          "definition": "combined ratio",
+          "security_scope": "AXIS consolidated",
+          "published_at": "2026-10-28",
+          "source_name": "Issuer IR",
+          "source_url": "https://s206.q4cdn.com/365175465/files/content_files/Q3-2026-Press-Release-FINAL-10-28-26.pdf#page=3",
+          "evidence_summary": "第三季綜合率94%。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "financial_period",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 3 consolidated underwriting table"
+        },
+        {
+          "evidence_id": "A03",
+          "metric_name": "CatLoss",
+          "metric_period": "2026Q3",
+          "value": 75,
+          "unit": "USD million",
+          "definition": "pre-tax catastrophe and weather losses net of reinsurance",
+          "security_scope": "AXIS consolidated",
+          "published_at": "2026-10-28",
+          "source_name": "Issuer IR",
+          "source_url": "https://s206.q4cdn.com/365175465/files/content_files/Q3-2026-Press-Release-FINAL-10-28-26.pdf#page=3",
+          "evidence_summary": "第三季稅前再保後災害及天候損失75M。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "financial_period",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 3"
+        }
+      ],
+      "core_metric_status": [
+        {
+          "metric_name": "Dividend",
+          "status": "search_excerpt_only",
+          "evidence_refs": [
+            "A01"
+          ],
+          "remaining_gap": "最新宣告與實際支付待確認"
+        },
+        {
+          "metric_name": "Combined",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "A02"
+          ],
+          "remaining_gap": "截至Q3"
+        },
+        {
+          "metric_name": "CatLoss",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "A03"
+          ],
+          "remaining_gap": "截至Q3"
+        }
+      ],
+      "missing_data": [
+        "最新宣告與實際支付待確認",
+        "截至Q3",
+        "截至Q3"
+      ]
+    },
+    {
+      "ticker": "F-B",
+      "security_identity": "Ford Motor Company 6.20% notes due 2059; vendor F-PB",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "Ford Motor 6.2% notes due 2059 credit rating Ford Motor issuer not Ford Credit",
+          "channel": "official_or_targeted",
+          "template_index": 1,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Ford Motor quarterly reported and adjusted free cash flow reconciliation 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 2,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Ford Credit consumer finance receivables 31 60 days past due 60 days past due SEC quarterly 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 3,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Ford Motor NHTSA recall report recall number campaign date affected vehicles costs 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 4,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Reuters Ford recall December 2 2026 704000 vehicles",
+          "channel": "credible_news",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 4,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        }
+      ],
+      "selected_sources": [
+        {
+          "source_id": "f1",
+          "ticker": "F-B",
+          "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f2",
+          "ticker": "F-B",
+          "url": "https://www.sec.gov/Archives/edgar/data/38009/000003800926000095/fmcc-20260930.htm",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f3",
+          "ticker": "F-B",
+          "url": "https://www.reuters.com/business/autos-transportation/how-fords-investigation-into-suv-exhaust-defects-unfolded-2026-12-02/",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f4",
+          "ticker": "F-B",
+          "url": "https://cdn.companiesmarketcap.com/ford/sec-reports-10q/0000037996-26-000191/",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f5",
+          "ticker": "F-B",
+          "url": "https://www.investing.com/news/stock-market-news/how-fords-investigation-into-suv-exhaust-defects-unfolded-5062208",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f6",
+          "ticker": "F-B",
+          "url": "https://apnews.com/article/b7e699e04c274f19ba66128dc5473bd1",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f7",
+          "ticker": "F-B",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V782-7834.pdf#page=2",
+          "status": "opened_relevant_body",
+          "reason": "NHTSA acknowledgement正文第1-2頁；兩頁截圖失敗",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f8",
+          "ticker": "F-B",
+          "url": "https://s205.q4cdn.com/882619693/files/content_files/Ford-Motor-Company-Q3-2026-Earnings-Presentation.pdf#page=28",
+          "status": "opened_relevant_body",
+          "reason": "PDF adjusted FCF reconciliation正文；第28頁截圖失敗",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "f9",
+          "ticker": "F-B",
+          "url": "https://cdn.companiesmarketcap.com/cad/ford/sec-reports-10q/0000037996-26-000191/",
+          "status": "not_opened",
+          "reason": "selected result snippet 31-60 days only",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        }
+      ],
+      "events": [
+        {
+          "event_date": "2026-11-24",
+          "published_at": "2026-12-02",
+          "publication_note": "NHTSA確認函日期12/01；函內明示VIN 12/02可查，12/02公開報導亦見搜尋摘要。",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_name": "NHTSA",
+          "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V782-7834.pdf#page=2",
+          "headline": "Ford 26V782 召回申報",
+          "evidence_summary": "704,152輛美國潛在受影響車輛，財務成本未知。",
+          "security_scope": "Ford Motor",
+          "verification_status": "opened_verified",
+          "score_eligible": false
+        }
+      ],
+      "background": [],
+      "metric_evidence": [
+        {
+          "evidence_id": "F01",
+          "metric_name": "FCF",
+          "metric_period": "2026Q3",
+          "value": 4667,
+          "unit": "USD million",
+          "definition": "company adjusted FCF non-GAAP",
+          "security_scope": "Ford Motor company adjusted excluding Ford Credit operating CF",
+          "published_at": "2026-10-28",
+          "source_name": "Issuer IR",
+          "source_url": "https://s205.q4cdn.com/882619693/files/content_files/Ford-Motor-Company-Q3-2026-Earnings-Presentation.pdf#page=28",
+          "evidence_summary": "調整後FCF 4,667M；不是reported FCF。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "financial_period",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "page 28 reconciliation"
+        },
+        {
+          "evidence_id": "F02",
+          "metric_name": "Delinq",
+          "metric_period": "2026-09-30",
+          "value": 1,
+          "unit": "%",
+          "definition": "31–60 days past due proportion",
+          "security_scope": "Ford Credit consumer receivables",
+          "published_at": null,
+          "source_name": "CompaniesMarketCap filing mirror",
+          "source_url": "https://cdn.companiesmarketcap.com/cad/ford/sec-reports-10q/0000037996-26-000191/",
+          "evidence_summary": "摘要列31–60日逾期1.0%，不可當作>60日比例。",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_kind": "financial_candidate",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "not_opened",
+          "source_locator": null
+        },
+        {
+          "evidence_id": "F03",
+          "metric_name": "Recall",
+          "metric_period": "2026-11-24",
+          "value": 704152,
+          "unit": "potentially affected US vehicles",
+          "definition": "NHTSA 26V782 / Ford 26S84",
+          "security_scope": "Ford Motor",
+          "published_at": "2026-12-01",
+          "source_name": "NHTSA",
+          "source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V782-7834.pdf#page=2",
+          "evidence_summary": "11/24申報，12/01監管確認，12/02 VIN可查；成本未量化。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "regulatory_event",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "NHTSA acknowledgement pp.1–2"
+        }
+      ],
+      "core_metric_status": [
+        {
+          "metric_name": "FCF",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "F01"
+          ],
+          "remaining_gap": "調整後口徑已核實；reported FCF仍缺"
+        },
+        {
+          "metric_name": "Delinq",
+          "status": "search_excerpt_only",
+          "evidence_refs": [
+            "F02"
+          ],
+          "remaining_gap": ">60日率未核實"
+        },
+        {
+          "metric_name": "Recall",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "F03"
+          ],
+          "remaining_gap": "車輛數非財務成本"
+        },
+        {
+          "metric_name": "Rating",
+          "status": "missing",
+          "evidence_refs": [],
+          "remaining_gap": "Ford Motor issuer rating未取得"
+        }
+      ],
+      "missing_data": [
+        "調整後口徑已核實；reported FCF仍缺",
+        ">60日率未核實",
+        "車輛數非財務成本",
+        "Ford Motor issuer rating未取得"
+      ]
+    },
+    {
+      "ticker": "UZD",
+      "security_identity": "Array Digital Infrastructure Inc former US Cellular 6.25% Senior Notes due September 1 2069 NYSE UZD",
+      "search_status": "partial",
+      "search_attempts": [
+        {
+          "query": "Array Digital Infrastructure UZD 2069 notes redemption trustee notice CUSIP 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 1,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Array 10-K exhibit 4.7 2069 notes outstanding principal optional redemption terms",
+          "channel": "official_or_targeted",
+          "template_index": 2,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Array 10-Q 2069 notes principal exchange T-Mobile original notes remaining 2026 Q3",
+          "channel": "official_or_targeted",
+          "template_index": 3,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Array Digital Infrastructure T-Mobile spectrum asset sale closing regulatory approval 2026-11-20 2026-12-03",
+          "channel": "official_or_targeted",
+          "template_index": 4,
+          "status": "executed",
+          "batch_id": 3,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Array Digital Infrastructure spectrum sale news November 20 December 3 2026",
+          "channel": "credible_news",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 4,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        },
+        {
+          "query": "Array Digital Infrastructure November 6 2026 third quarter 10-Q pdf spectrum 2069 notes",
+          "channel": "official_or_targeted",
+          "template_index": null,
+          "status": "executed",
+          "batch_id": 5,
+          "source_urls": [],
+          "open_result": [],
+          "source_attribution_status": "batch_only_unavailable",
+          "note": "實際查詢已送出；工具合併回傳，不能逐條可靠還原命中網址。請見本標的selected_sources。"
+        }
+      ],
+      "selected_sources": [
+        {
+          "source_id": "u1",
+          "ticker": "UZD",
+          "url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000052/ad-20260930.htm",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "u2",
+          "ticker": "UZD",
+          "url": "https://www.prnewswire.com/news-releases/array-reports-third-quarter-2026-results-302931520.html",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "u3",
+          "ticker": "UZD",
+          "url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000012/array202510-kexhibit47.htm",
+          "status": "opened_relevant_body",
+          "reason": "SEC Exhibit 4.7 正文，歷史身分及合約條款",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "u4",
+          "ticker": "UZD",
+          "url": "https://investors.arrayinc.com/news/news-details/2026/Array-reports-third-quarter-2026-results/default.aspx",
+          "status": "blocked",
+          "reason": "open: internal error",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "u5",
+          "ticker": "UZD",
+          "url": "https://s206.q4cdn.com/566645195/files/content_files/Q3-2026-Earnings-Presentation.pdf#page=16",
+          "status": "opened_relevant_body",
+          "reason": "Array section pages 16/20正文；第20頁截圖失敗",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        },
+        {
+          "source_id": "u6",
+          "ticker": "UZD",
+          "url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000052/R13.htm",
+          "status": "not_opened",
+          "reason": "selected snippet only",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "retrieval_time_precision": "batch_end_time_not_individual_timestamp"
+        }
+      ],
+      "events": [],
+      "background": [],
+      "metric_evidence": [
+        {
+          "evidence_id": "U01",
+          "metric_name": "Redemption",
+          "metric_period": "contract terms",
+          "value": 100,
+          "unit": "% of principal plus accrued unpaid interest",
+          "definition": "optional redemption from 2025-09-01",
+          "security_scope": "original Array UZD",
+          "published_at": null,
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000012/array202510-kexhibit47.htm",
+          "evidence_summary": "可依契約贖回，不是實際通知或清償證明。",
+          "verification_status": "contract_only",
+          "score_eligible": false,
+          "evidence_kind": "contract",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "lines 67-78"
+        },
+        {
+          "evidence_id": "U02",
+          "metric_name": "Issuer",
+          "metric_period": "2025-12-31",
+          "value": 105822250,
+          "unit": "USD principal",
+          "definition": "historical outstanding principal per securities exhibit",
+          "security_scope": "original Array UZD",
+          "published_at": null,
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000012/array202510-kexhibit47.htm",
+          "evidence_summary": "原始Array 2069債券歷史本金105,822,250美元；不等於現值。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "historical_identity",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "lines 9,47-63"
+        },
+        {
+          "evidence_id": "U03",
+          "metric_name": "Issuer",
+          "metric_period": "2026Q3",
+          "value": "Array Digital Infrastructure",
+          "unit": null,
+          "definition": "SEC Q3 10-Q registered security identification",
+          "security_scope": "original UZD",
+          "published_at": "2026-11-06",
+          "source_name": "SEC issuer filing",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000052/ad-20260930.htm",
+          "evidence_summary": "當季SEC搜尋摘要列UZD；正文未開啟。",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_kind": "identity_candidate",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "blocked",
+          "source_locator": null
+        },
+        {
+          "evidence_id": "U04",
+          "metric_name": "AssetSale",
+          "metric_period": "2026Q3 update",
+          "value": null,
+          "unit": null,
+          "definition": "remaining spectrum regulatory approval, subject to closing conditions",
+          "security_scope": "Array",
+          "published_at": "2026-11-06",
+          "source_name": "Issuer IR",
+          "source_url": "https://s206.q4cdn.com/566645195/files/content_files/Q3-2026-Earnings-Presentation.pdf#page=16",
+          "evidence_summary": "公司簡報仍列部分頻譜交易待交割；未證實後續完成。",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_kind": "dated_status",
+          "retrieved_at": "2026-12-04T10:27:45+08:00",
+          "source_open_result": "opened_relevant_body",
+          "source_locator": "pages 16,20"
+        }
+      ],
+      "core_metric_status": [
+        {
+          "metric_name": "Redemption",
+          "status": "contract_only",
+          "evidence_refs": [
+            "U01"
+          ],
+          "remaining_gap": "最新call notice及清償未取得"
+        },
+        {
+          "metric_name": "Issuer",
+          "status": "search_excerpt_only",
+          "evidence_refs": [
+            "U02",
+            "U03"
+          ],
+          "remaining_gap": "歷史身分正文已核實，最新10-Q僅摘要"
+        },
+        {
+          "metric_name": "AssetSale",
+          "status": "opened_verified",
+          "evidence_refs": [
+            "U04"
+          ],
+          "remaining_gap": "11/06狀態；最新交割仍缺"
+        }
+      ],
+      "missing_data": [
+        "最新call notice及清償未取得",
+        "歷史身分正文已核實，最新10-Q僅摘要",
+        "11/06狀態；最新交割仍缺"
+      ]
+    }
+  ],
+  "limitations": [
+    "互動式複驗，不是排程自動驗收。",
+    "所有分數資格均為false。",
+    "每批合併結果無精確query-to-URL映射，逐查詢source_urls/open_result留空，另保留selected_sources實際開啟紀錄。",
+    "PDF正文文字可讀，截圖工具失敗；未宣稱頁面影像驗證。",
+    "retrieved_at使用本輪搜尋結束時間，非逐URL精確時間。",
+    "事件與已知財報分離；未確認新事件不代表沒有風險。",
+    "原規格要求逐條映射尚未滿足，整體PARTIAL。"
+  ]
+}
