@@ -1,0 +1,196 @@
+{
+  "type": "USPreferredStockIntelligenceSearchProfile",
+  "schema_version": "1.0-poc3",
+  "version": "1.0.0",
+  "date_taipei": "2026-12-04",
+  "purpose": "poc_only",
+  "production_eligible": false,
+  "window_policy": {
+    "timezone": "America/New_York",
+    "lookback_days": 14,
+    "inclusive": true,
+    "background_separate": true
+  },
+  "target_count": 6,
+  "required_core_metric_count": 22,
+  "targets": [
+    {
+      "ticker": "CTGG",
+      "core_metric_priority": [
+        "FCF",
+        "Rating",
+        "Debt"
+      ],
+      "identity": "Qwest Corporation 6.500% Senior Notes due 2051, Lumen guarantor; CTGG Nasdaq",
+      "queries": [
+        "Qwest Corporation CTGG 6.500% 2051 Lumen 10-Q Nasdaq debt ratings",
+        "Lumen quarterly free cash flow including and excluding special items reconciliation",
+        "Qwest unsecured notes outstanding principal maturity liquidity rating agency",
+        "Lumen Qwest CTGG refinancing default redemption credit news {window_start} {window_end}"
+      ],
+      "guards": [
+        "Separate Lumen consolidated guarantor from Qwest issuer; never substitute parent metrics as direct issuer metrics.",
+        "Keep reported and excluding-special-items FCF separate; retain USD scale and period.",
+        "Credit rating agency, rated obligor, debt class and action date required."
+      ]
+    },
+    {
+      "ticker": "BHFAL",
+      "core_metric_priority": [
+        "Interest",
+        "RBC",
+        "Liquidity",
+        "Rating",
+        "Merger"
+      ],
+      "identity": "Brighthouse Financial Inc 6.250% junior subordinated debentures due 2058",
+      "queries": [
+        "Brighthouse BHFAL 6.25% 2058 actual interest payment trustee deferral notice",
+        "Brighthouse Financial SEC 10-Q RBC combined estimate holding company liquid assets",
+        "Brighthouse Financial Aquarian merger outside date amendment regulatory approval {window_start} {window_end}",
+        "Brighthouse Financial Fitch AM Best Moody S&P junior subordinated rating watch {window_start} {window_end}"
+      ],
+      "guards": [
+        "Distinguish contractual scheduled coupon, declared or announced payment, actual settlement and deferral; scheduled date is not paid.",
+        "Never treat preferred-stock dividends or subsidiary solvency ratings as BHFAL payment or issue rating.",
+        "Keep RBC estimate range, holding company liquidity, merger outside date and actual closing separate."
+      ]
+    },
+    {
+      "ticker": "OPI",
+      "core_metric_priority": [
+        "Liquidity",
+        "Debt",
+        "AFFO",
+        "Occupancy"
+      ],
+      "identity": "Office Properties Income Trust reorganized common shares Nasdaq OPI",
+      "queries": [
+        "Office Properties Income Trust SEC 10-Q debt principal carrying amount cash restricted cash September 30",
+        "Office Properties Income Trust quarterly supplemental AFFO adjusted funds from operations definition",
+        "Office Properties Income Trust bankruptcy emergence debt redemption property sales leasing {window_start} {window_end}",
+        "Office Properties Income Trust all properties percent leased comparable properties occupancy"
+      ],
+      "guards": [
+        "Distinguish FFO normalized FFO and AFFO; missing AFFO stays missing.",
+        "Separate principal from carrying value, restricted cash from available liquidity, and as-of date from later redemptions.",
+        "Separate predecessor and successor; percent leased is not physical occupancy."
+      ]
+    },
+    {
+      "ticker": "AXS-E",
+      "core_metric_priority": [
+        "Dividend",
+        "Combined",
+        "CatLoss"
+      ],
+      "identity": "AXIS Capital 5.50% Series E depositary preferred shares",
+      "queries": [
+        "AXIS Capital Series E 5.50% preferred depositary share quarterly dividend declared payable {window_start} {window_end}",
+        "AXIS Capital dividend history Series E record payment date latest",
+        "AXIS Capital quarterly combined ratio catastrophe weather losses net reinsurance",
+        "AXIS Capital rating catastrophe losses capital preferred dividend news {window_start} {window_end}"
+      ],
+      "guards": [
+        "Verify Series E and per depositary share, not common share or per whole preferred share.",
+        "Declaration, scheduled payment and actual payment are distinct.",
+        "CatLoss must retain USD million, period and pre-tax/net reinsurance scope."
+      ]
+    },
+    {
+      "ticker": "F-B",
+      "core_metric_priority": [
+        "FCF",
+        "Delinq",
+        "Recall",
+        "Rating"
+      ],
+      "identity": "Ford Motor Company 6.20% notes due 2059; vendor F-PB",
+      "queries": [
+        "Ford Motor 6.2% notes due 2059 credit rating Ford Motor issuer not Ford Credit",
+        "Ford Motor quarterly reported and adjusted free cash flow reconciliation",
+        "Ford Credit consumer finance receivables 31 60 days past due 60 days past due SEC quarterly",
+        "Ford Motor NHTSA recall report recall number campaign date affected vehicles costs {window_start} {window_end}"
+      ],
+      "guards": [
+        "Distinguish Ford Motor issuer from Ford Credit subsidiary.",
+        "Separate company adjusted and reported FCF; preserve delinquency population and aging threshold.",
+        "Dedup same recall across news and NHTSA; number of vehicles is not dollar cost."
+      ]
+    },
+    {
+      "ticker": "UZD",
+      "core_metric_priority": [
+        "Redemption",
+        "Issuer",
+        "AssetSale"
+      ],
+      "identity": "Array Digital Infrastructure Inc former US Cellular 6.25% Senior Notes due September 1 2069 NYSE UZD",
+      "queries": [
+        "Array Digital Infrastructure UZD 2069 notes redemption trustee notice CUSIP {window_start} {window_end}",
+        "Array 10-K exhibit 4.7 2069 notes outstanding principal optional redemption terms",
+        "Array 10-Q 2069 notes principal exchange T-Mobile original notes remaining",
+        "Array Digital Infrastructure T-Mobile spectrum asset sale closing regulatory approval {window_start} {window_end}"
+      ],
+      "guards": [
+        "Original Array UZD is distinct from new T-Mobile exchange notes despite same terms.",
+        "Call eligibility, actual call notice, payment/settlement and redemption completion are distinct.",
+        "Historical outstanding amount is not current amount; approval is not transaction closing."
+      ]
+    }
+  ],
+  "workflow": [
+    "Resolve security identity and issuer/guarantor scope.",
+    "Search exact issuer/legal name and security; search official and credible news separately.",
+    "For each missing core metric, search its definition/filing section and latest period, not only ticker headlines.",
+    "Open official source and inspect relevant text/table. For inaccessible documents record open failure, do not promote snippets.",
+    "Record exact executed query, actual URL, channel, retrieval status and source date; allow no relevant result only with actual attempt.",
+    "Deduplicate by event identity and distinguish event date from publication date.",
+    "Validate each of 22 core metrics with separate evidence status; keep missing and candidate values separate from score-eligible metrics.",
+    "Publish immutable snapshot and read back before manifest. POC only."
+  ],
+  "verification_status": {
+    "opened_verified": "Relevant正文 actually accessed; still require definition/scope/date and applicability checks.",
+    "search_excerpt_only": "Search excerpt visible; open failed or not done; candidate only, no scoring.",
+    "prior_snapshot_only": "Previously published POC assertion, not independently re-opened on this run.",
+    "contract_only": "Historical contract terms verified; not proof of current performance.",
+    "missing": "No sufficient evidence."
+  },
+  "required_fields": {
+    "search_attempt": [
+      "query",
+      "channel",
+      "status",
+      "source_urls",
+      "open_result"
+    ],
+    "evidence": [
+      "metric_name",
+      "metric_period",
+      "value",
+      "unit",
+      "definition",
+      "security_scope",
+      "published_at",
+      "source_name",
+      "source_url",
+      "evidence_summary",
+      "verification_status",
+      "score_eligible",
+      "evidence_kind"
+    ],
+    "coverage": [
+      "search_coverage_status",
+      "core_metric_coverage",
+      "source_open_coverage"
+    ]
+  },
+  "acceptance": {
+    "separate_coverage_dimensions": true,
+    "all_6_targets": true,
+    "core_metric_status_count": 22,
+    "allow_explicit_missing": true,
+    "never_promote_unopened_evidence": true,
+    "no_production_write": true
+  }
+}
