@@ -1,0 +1,193 @@
+{
+  "type": "USPreferredStockNewsAlertSearchProfile",
+  "schema_version": "1.0",
+  "version": "1.0.0",
+  "purpose": "poc_only",
+  "production_eligible": false,
+  "objective": "降低持股重大消息漏報；不是財務研究、消息真偽查核或交易建議。",
+  "window": {
+    "timezone": "America/New_York",
+    "lookback_calendar_days": 14,
+    "include_today": true,
+    "retain_unresolved_critical": true,
+    "unknown_date": "保留重大或有新動態的相關消息，標示日期不明，不當作已確認新事件"
+  },
+  "run_order": [
+    "critical",
+    "general",
+    "specific"
+  ],
+  "query_policy": "依 lane 跨六檔逐輪搜尋，先完成全部 critical；模板是起點而非固定次數或完整性保證；必要時拆分查詢或補查。每輪實際使用搜尋工具，依結果據實記錄成功、失敗或未執行。不要聲稱沒有搜尋到的內容。使用當前日期範圍或搜尋工具的近期篩選，必要時移除限制搜尋未解決重大事件。",
+  "targets": [
+    {
+      "ticker": "CTGG",
+      "identity": "Qwest Corporation 6.500% Senior Notes due 2051, Lumen guarantor; CTGG Nasdaq",
+      "queries": {
+        "critical": "Qwest CTGG Lumen notes bankruptcy default missed interest delisting credit downgrade debt exchange redemption",
+        "general": "Lumen Technologies Qwest CTGG latest news company updates earnings",
+        "specific": "Qwest Lumen debt refinancing exchange offer asset sale restructuring credit rating senior notes"
+      }
+    },
+    {
+      "ticker": "BHFAL",
+      "identity": "Brighthouse Financial Inc 6.250% junior subordinated debentures due 2058",
+      "queries": {
+        "critical": "Brighthouse Financial BHFAL bankruptcy default interest deferral delisting redemption downgrade",
+        "general": "Brighthouse Financial BHFAL latest news company updates earnings",
+        "specific": "Brighthouse Aquarian acquisition merger regulatory approval extension closing debt change of control BHFAL"
+      }
+    },
+    {
+      "ticker": "OPI",
+      "identity": "Office Properties Income Trust reorganized common shares Nasdaq OPI; not former OPINL notes",
+      "queries": {
+        "critical": "Office Properties Income Trust OPI bankruptcy restructuring liquidation delisting trading suspension debt default",
+        "general": "Office Properties Income Trust OPI latest news operations earnings",
+        "specific": "Office Properties Income Trust property sales debt maturities financing liquidity leasing dividend reorganization"
+      }
+    },
+    {
+      "ticker": "AXS-E",
+      "identity": "AXIS Capital 5.50% Series E depositary preferred shares; vendor AXS-PE",
+      "queries": {
+        "critical": "AXIS Capital Series E preferred AXS-E AXS-PE dividend suspension redemption downgrade insolvency delisting",
+        "general": "AXIS Capital Holdings latest news earnings business developments",
+        "specific": "AXIS Capital Series E preferred dividend call notice catastrophe loss reserves capital ratings"
+      }
+    },
+    {
+      "ticker": "F-B",
+      "identity": "Ford Motor Company 6.20% notes due 2059; vendor F-PB",
+      "queries": {
+        "critical": "Ford Motor F-B F-PB 2059 notes default missed interest redemption delisting bankruptcy downgrade",
+        "general": "Ford Motor latest news business earnings company developments",
+        "specific": "Ford Motor Ford Credit recalls warranty cash flow liquidity financing credit rating debt"
+      }
+    },
+    {
+      "ticker": "UZD",
+      "identity": "Array Digital Infrastructure Inc former US Cellular 6.25% Senior Notes due September 1 2069 NYSE UZD",
+      "queries": {
+        "critical": "Array Digital Infrastructure UScellular UZD 2069 notes default missed interest redemption delisting debt assumption issuer change",
+        "general": "Array Digital Infrastructure UScellular UZD latest news company updates earnings",
+        "specific": "Array Digital Infrastructure T-Mobile spectrum sale closing debt exchange tender original UZD notes trustee redemption"
+      }
+    }
+  ],
+  "event_policy": {
+    "include": [
+      "官方公告",
+      "新聞媒體",
+      "評等及交易所消息",
+      "搜尋摘要",
+      "有具體標的與內容的未證實傳聞"
+    ],
+    "source_body_required": false,
+    "financial_metrics_required": false,
+    "source_label": [
+      "official_announcement",
+      "media_report",
+      "unconfirmed_rumor",
+      "other_or_unknown"
+    ],
+    "urgency": [
+      "critical",
+      "attention",
+      "routine"
+    ],
+    "novelty": [
+      "new",
+      "updated",
+      "ongoing",
+      "unknown"
+    ],
+    "critical_examples": [
+      "破產／重整／清算",
+      "下市／停牌／OTC／交易資格",
+      "停止或延遲付息／配息",
+      "違約／強制交換",
+      "影響證券存續的贖回／發行人變更"
+    ],
+    "attention_examples": [
+      "降評或負面展望",
+      "收購／監管進展",
+      "資金壓力",
+      "重大營運或財報事件"
+    ],
+    "rule": "警示等級反映值得關注程度，不等於證實或風險分數。未證實重大傳聞也可列 critical，但明示傳聞；保留具體來源、日期與摘要，不捏造 URL、日期、原文或確認狀態；無 URL 可用 null 並註明無法取得，不假裝已查證。相同事件合併來源，進展不當重複刪除。不要把舊 OPINL 或其他證券、T-Mobile 交換後新券誤當當前持股。"
+  },
+  "coverage": {
+    "lane_status": [
+      "success",
+      "failed",
+      "not_attempted"
+    ],
+    "target_status": [
+      "searched",
+      "partial",
+      "failed",
+      "not_run"
+    ],
+    "run_status": [
+      "COMPLETE",
+      "PARTIAL",
+      "FAILED"
+    ],
+    "rule": "三 lane 全成功才為 searched；部分成功為 partial；無成功且曾嘗試為 failed；全未嘗試為 not_run。六檔全 searched 才為 COMPLETE；有任一 lane 成功但未全成功為 PARTIAL；零成功為 FAILED。成功只表示實際搜尋返回可判讀結果，不保證全面。只有實際成功的搜尋範圍可說未發現相關新增消息；其餘顯示搜尋不足，不得宣稱安全。"
+  },
+  "snapshot_contract": {
+    "type": "USPreferredStockNewsAlertSnapshot",
+    "schema_version": "1.0",
+    "fields": [
+      "type",
+      "schema_version",
+      "purpose",
+      "production_eligible",
+      "run_id",
+      "execution_mode",
+      "started_at_taipei",
+      "generated_at_taipei",
+      "window_start",
+      "window_end",
+      "coverage_status",
+      "profile_blob_sha",
+      "targets"
+    ],
+    "target_fields": [
+      "ticker",
+      "search_status",
+      "lanes",
+      "events"
+    ],
+    "lane_fields": [
+      "name",
+      "status",
+      "queries",
+      "note"
+    ],
+    "event_fields": [
+      "title",
+      "summary",
+      "published_at",
+      "event_date",
+      "urgency",
+      "source_label",
+      "novelty",
+      "sources"
+    ],
+    "source_fields": [
+      "name",
+      "url"
+    ],
+    "date_policy": "published_at/event_date 為 YYYY-MM-DD 或 null，分開保留。sources 為至少一項實際取得的來源，url 為原始網址或 null。"
+  },
+  "publish": {
+    "repo": "Gary172Lee/iSecretary-LIFF",
+    "branch": "poc/chatgpt-intelligence-20261204",
+    "directory": "USPreferredStockDayInfo/intelligence/poc/news_alert/",
+    "snapshot_pattern": "NewsAlert_{run_id}.json",
+    "manifest": "latest_news_alert_manifest.json",
+    "run_status": "latest_news_alert_run_status.json",
+    "policy": "僅在 POC-6B 實際執行時：寫不可覆蓋 snapshot，讀回比對內容及 blob SHA，再最後寫 manifest（run_id、coverage_status、snapshot_path、snapshot_blob_sha、profile_blob_sha、generated_at_taipei、last_complete_snapshot_path 或 null、production_eligible=false）；讀回 manifest。PARTIAL 可發布，清楚標示，保留上一完整快照指標；零成功不更新 manifest，只盡力寫失敗 run_status，回覆失敗原因。寫入失敗不宣稱成功，維持舊指標，列出實際成功與失敗步驟。禁止寫 main、正式報告、歷史資料、行情及舊 POC 檔。"
+  }
+}
