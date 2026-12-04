@@ -1,0 +1,393 @@
+{
+  "type": "USPreferredStockIntelligenceQualityAudit",
+  "schema_version": "1.0-poc3",
+  "version": "1.0.0",
+  "date_taipei": "2026-12-04",
+  "producer": "ChatGPT interactive POC-3",
+  "purpose": "poc_only",
+  "production_eligible": false,
+  "result": "partial",
+  "baseline": {
+    "snapshot_path": "USPreferredStockDayInfo/intelligence/poc/Intelligence_20261204_095521.json",
+    "snapshot_blob_sha": "fd15c8f344abcc7268b9412d047d3c6f2a39190f",
+    "manifest_blob_sha": "c05036dfffec0b0204312811af949d2f89f5e04a",
+    "target_count": 6,
+    "events": 1,
+    "metric_evidence": 12,
+    "window_start": "2026-11-20",
+    "window_end": "2026-12-03",
+    "window_timezone": "America/New_York"
+  },
+  "core_metric_count": 22,
+  "targets": [
+    {
+      "ticker": "CTGG",
+      "evidence": [
+        {
+          "metric_name": "FCF",
+          "value": -354,
+          "unit": "USD million",
+          "metric_period": "2026Q3",
+          "published_at": "2026-11-04",
+          "security_scope": "Lumen consolidated guarantor",
+          "definition": "FCF including special items",
+          "source_url": "https://ir.lumen.com/news/news-details/2026/Lumen-Technologies-Reports-Solid-Third-Quarter-2026-Results-Strategic-Growth-and-Operating-Leverage-Gain-Momentum/default.aspx",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "搜尋摘要列 -354M，排除特殊項目 -76M，差額278M；不可混為同一定義，正文開啟失敗。"
+        },
+        {
+          "metric_name": "Rating",
+          "value": {
+            "Moodys": "Caa1",
+            "SP": "B",
+            "Fitch": "BB"
+          },
+          "unit": null,
+          "metric_period": "2026Q3 filing date",
+          "published_at": null,
+          "security_scope": "Qwest Corporation unsecured debt class",
+          "definition": "issuer-reported senior unsecured ratings",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000073/lumn-20260930.htm",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "SEC搜尋摘要列Qwest無擔保債評等；未取得各機構原始評等公告及正文，非單券已核實評等。"
+        }
+      ],
+      "core_status": {
+        "FCF": "prior_snapshot_only_parent_proxy_plus_candidate",
+        "Rating": "candidate",
+        "Debt": "missing"
+      },
+      "missing": [
+        "Qwest specific debt balance",
+        "direct issue-level rating",
+        "FCF full text and Qwest scope",
+        "current-window new events"
+      ]
+    },
+    {
+      "ticker": "BHFAL",
+      "evidence": [
+        {
+          "metric_name": "Interest",
+          "value": 6.25,
+          "unit": "% annual",
+          "metric_period": "contract terms",
+          "published_at": "2018-09-05",
+          "security_scope": "BHFAL specific debenture",
+          "definition": "contractual coupon; quarterly Mar15 Jun15 Sep15 Dec15; permitted deferral up to five years",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1685040/000119312518268354/d616691d424b2.htm",
+          "verification_status": "contract_only",
+          "score_eligible": false,
+          "evidence_summary": "SEC招股補充文件正文已開啟；12/15為契約付息日，不是已付息證明。"
+        },
+        {
+          "metric_name": "Rating",
+          "value": null,
+          "unit": null,
+          "metric_period": "2026-11-05",
+          "published_at": "2026-11-05",
+          "security_scope": "BHF and BH Holdings issuer / certain insurance subsidiaries",
+          "definition": "Fitch Rating Watch Negative",
+          "source_url": "https://financialfilings.com/filings/brighthouse-financial-inc/interim-quarterly-report/2026/75744396/",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "搜尋摘要所述發行人及保險子公司評等列負向觀察；未核對官方正文與BHFAL單券評等。"
+        }
+      ],
+      "core_status": {
+        "Interest": "contract_only_actual_missing",
+        "RBC": "prior_snapshot_only",
+        "Liquidity": "prior_snapshot_only",
+        "Rating": "candidate",
+        "Merger": "prior_snapshot_only_latest_extension_missing"
+      },
+      "missing": [
+        "actual BHFAL payment/deferral",
+        "post-Nov5 merger amendment",
+        "specific rating and rating source",
+        "current-window events"
+      ]
+    },
+    {
+      "ticker": "OPI",
+      "evidence": [
+        {
+          "metric_name": "Liquidity",
+          "value": 60.643,
+          "unit": "USD million",
+          "metric_period": "2026-09-30",
+          "published_at": "2026-11-09",
+          "security_scope": "OPI successor consolidated",
+          "definition": "cash and cash equivalents (restricted cash separate)",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000048/exhibit992opiq32026earni.htm",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "搜尋摘要另列 restricted cash 24.884M；不可加總為可用流動性。"
+        },
+        {
+          "metric_name": "Debt",
+          "value": 1658.706,
+          "unit": "USD million",
+          "metric_period": "2026-09-30",
+          "published_at": "2026-11-09",
+          "security_scope": "OPI successor consolidated",
+          "definition": "gross secured debt principal total",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000048/exhibit992opiq32026earni.htm",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "SEC搜尋摘要的Debt Summary；與期末帳面淨額1619.058M不同。未重新開啟全文。"
+        }
+      ],
+      "core_status": {
+        "Liquidity": "candidate",
+        "Debt": "candidate",
+        "AFFO": "missing",
+        "Occupancy": "prior_snapshot_only_percent_leased"
+      },
+      "missing": [
+        "AFFO explicitly defined",
+        "latest post-quarter debt reconciliation",
+        "available borrowing capacity",
+        "full text for candidate values"
+      ]
+    },
+    {
+      "ticker": "AXS-E",
+      "evidence": [
+        {
+          "metric_name": "Dividend",
+          "value": 0.34375,
+          "unit": "USD per depositary share",
+          "metric_period": "2026-09-16 declaration",
+          "published_at": "2026-09-16",
+          "security_scope": "Series E 5.50% depositary share",
+          "definition": "declared quarterly dividend; scheduled payment 2026-10-15",
+          "source_url": "https://investor.axiscapital.com/investors/press-releases/news-details/2026/Axis-Capital-Declares-Quarterly-Dividends-ac2d017cd/default.aspx",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "IR搜尋摘要列9/16宣告及10/15預定支付，不是實際入帳證明；正文開啟失敗。"
+        }
+      ],
+      "core_status": {
+        "Dividend": "candidate",
+        "Combined": "prior_snapshot_only",
+        "CatLoss": "prior_snapshot_only"
+      },
+      "missing": [
+        "later Series E declaration or actual payment confirmation",
+        "current-window event"
+      ]
+    },
+    {
+      "ticker": "F-B",
+      "evidence": [
+        {
+          "metric_name": "Delinq",
+          "value": 0.4,
+          "unit": "%",
+          "metric_period": "2026-09-30",
+          "published_at": null,
+          "security_scope": "Ford Credit consumer receivables",
+          "definition": "greater than 60 days past due share",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/R16.htm",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "SEC搜尋摘要列9月底 consumer receivables >60日逾期0.4%；分母與欄位應再核實。"
+        },
+        {
+          "metric_name": "Recall",
+          "value": 704152,
+          "unit": "vehicles",
+          "metric_period": "2026-12-02",
+          "published_at": "2026-12-02",
+          "security_scope": "Ford Motor US recall",
+          "definition": "US affected vehicle count",
+          "source_url": "https://www.nhtsa.gov/press-releases/ford-recall-carbon-monoxide-risk",
+          "verification_status": "search_excerpt_only",
+          "score_eligible": false,
+          "evidence_summary": "NHTSA搜尋摘要；Reuters另報全球近80萬。範圍不同，不新增重複事件，財務損失未知。"
+        }
+      ],
+      "core_status": {
+        "FCF": "prior_snapshot_only_adjusted",
+        "Delinq": "candidate",
+        "Recall": "prior_snapshot_event_plus_candidate",
+        "Rating": "missing"
+      },
+      "missing": [
+        "Ford Motor issuer rating",
+        "reported FCF",
+        "recall cost",
+        "NHTSA full text"
+      ]
+    },
+    {
+      "ticker": "UZD",
+      "evidence": [
+        {
+          "metric_name": "Issuer",
+          "value": "Array Digital Infrastructure",
+          "unit": null,
+          "metric_period": "2025 annual report exhibit",
+          "published_at": null,
+          "security_scope": "original UZD 2069 notes",
+          "definition": "senior unsecured notes, NYSE UZD, maturity 2069-09-01",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000012/array202510-kexhibit47.htm",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_summary": "已開啟SEC 2025 10-K Exhibit 4.7，直接確認原債與發行人；非T-Mobile新債。"
+        },
+        {
+          "metric_name": "Redemption",
+          "value": 100,
+          "unit": "% of principal plus accrued unpaid interest",
+          "metric_period": "contract terms",
+          "published_at": null,
+          "security_scope": "original UZD 2069 notes",
+          "definition": "optional call permitted on/after 2025-09-01",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000012/array202510-kexhibit47.htm",
+          "verification_status": "contract_only",
+          "score_eligible": false,
+          "evidence_summary": "合約允許全部或部分贖回，需通知；不表示已公告或完成贖回。"
+        },
+        {
+          "metric_name": "Issuer",
+          "value": 105822250,
+          "unit": "USD principal",
+          "metric_period": "2025 annual report exhibit",
+          "published_at": null,
+          "security_scope": "original UZD 2069 notes",
+          "definition": "historical outstanding principal per securities description",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000012/array202510-kexhibit47.htm",
+          "verification_status": "opened_verified",
+          "score_eligible": false,
+          "evidence_summary": "原發行5億美元，該文件列剩餘105,822,250美元；不可當作當前餘額。"
+        }
+      ],
+      "core_status": {
+        "Redemption": "contract_only_actual_missing",
+        "Issuer": "opened_historical_identity",
+        "AssetSale": "prior_snapshot_only"
+      },
+      "missing": [
+        "current outstanding principal",
+        "actual call notice and settlement",
+        "latest spectrum closing",
+        "exact filing date of historical exhibit"
+      ]
+    }
+  ],
+  "actual_search_queries": [
+    {
+      "ticker": "CTGG",
+      "query": "Lumen Qwest CTGG December 2026 December 3 November 2026 Qwest rating debt free cash flow third quarter 2026"
+    },
+    {
+      "ticker": "BHFAL",
+      "query": "Brighthouse Financial December 2026 merger extension December 6 2026 BHFAL interest AM Best November 2026"
+    },
+    {
+      "ticker": "OPI",
+      "query": "Office Properties Income Trust 2026 third quarter November 9 2026 liquidity debt AFFO OPI December 2026"
+    },
+    {
+      "ticker": "AXS-E",
+      "query": "AXIS Capital Series E preferred dividend November 2026 December 2026 AXS 5.50"
+    },
+    {
+      "ticker": "F-B",
+      "query": "Ford Motor Ford Credit third quarter 2026 delinquency rating December 2026 recall December 2 2026"
+    },
+    {
+      "ticker": "UZD",
+      "query": "Array Digital Infrastructure UZD 2069 notes November December 2026 redemption debt outstanding spectrum"
+    },
+    {
+      "ticker": "BHFAL",
+      "query": "site:sec.gov Brighthouse Financial 20260930 2026 November Fitch Rating Watch Negative BHF"
+    },
+    {
+      "ticker": "AXS-E",
+      "query": "site:investor.axiscapital.com 2026 November dividend series E AXIS Capital"
+    },
+    {
+      "ticker": "UZD",
+      "query": "site:sec.gov Array Digital Infrastructure 20260930 2069 notes outstanding"
+    },
+    {
+      "ticker": "F-B",
+      "query": "Ford Credit 2026 third quarter 60 day delinquency 2026 Ford Motor credit rating October 2026"
+    },
+    {
+      "ticker": "CTGG",
+      "query": "Qwest corporation 2026 September 30 10-Q CTGG Nasdaq debt credit ratings Qwest"
+    },
+    {
+      "ticker": "OPI",
+      "query": "Office Properties Income Trust November 2026 September 30 2026 cash cash equivalents liquidity 1658706"
+    },
+    {
+      "ticker": "BHFAL",
+      "query": "Brighthouse Financial Fitch November 5 2026 rating watch negative merger December 6 2026"
+    },
+    {
+      "ticker": "F-B",
+      "query": "Ford recall December 2 2026 704000 Reuters NHTSA carbon monoxide"
+    },
+    {
+      "ticker": "CTGG",
+      "query": "Qwest Corporation form 10-Q September 30 2026 CTGG Qwest debt Nasdaq site:sec.gov"
+    },
+    {
+      "ticker": "F-B",
+      "query": "Ford Credit 2026 third quarter 60 days past due delinquency rate site:sec.gov/Archives"
+    },
+    {
+      "ticker": "UZD",
+      "query": "Array Digital Infrastructure form 10-q November 6 2026 105822 2069 senior notes redemption"
+    },
+    {
+      "ticker": "CTGG",
+      "query": "Lumen \"third quarter 2026\" \"Free Cash Flow\" \"354\" Lumen November 4 2026 reported special items"
+    },
+    {
+      "ticker": "CTGG",
+      "query": "site:sec.gov \"Qwest\" \"CTGG\" \"2026\" \"Rating\" Qwest 2051 Lumen Moody Fitch"
+    },
+    {
+      "ticker": "F-B",
+      "query": "site:sec.gov Ford 2026 September 30 Ford Credit \"Greater than 60 days past due\" \"312\""
+    },
+    {
+      "ticker": "UZD",
+      "query": "site:sec.gov \"array202510-kexhibit47.htm\" 2026 10-K filing"
+    }
+  ],
+  "evidence_counts": {
+    "search_excerpt_only": 8,
+    "contract_only": 2,
+    "opened_verified": 2
+  },
+  "open_failures": [
+    "https://ir.lumen.com/news/news-details/2026/Lumen-Technologies-Reports-Solid-Third-Quarter-2026-Results-Strategic-Growth-and-Operating-Leverage-Gain-Momentum/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/18926/000001892626000073/lumn-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000037/bhf-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1456772/000145677226000048/exhibit992opiq32026earni.htm",
+    "https://investor.axiscapital.com/investors/press-releases/news-details/2026/Axis-Capital-Declares-Quarterly-Dividends-ac2d017cd/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/R16.htm",
+    "https://www.nhtsa.gov/press-releases/ford-recall-carbon-monoxide-risk",
+    "https://www.reuters.com/business/autos-transportation/how-fords-investigation-into-suv-exhaust-defects-unfolded-2026-12-02/",
+    "https://www.sec.gov/Archives/edgar/data/821130/000082113026000052/ad-20260930.htm"
+  ],
+  "notes": [
+    "Prior snapshot unchanged. This interactive audit is not a scheduled run.",
+    "Only two distinct relevant original documents successfully reopened: BHFAL prospectus and Array securities-description exhibit. SEC company landing page loaded shell only, not valid evidence.",
+    "All audit evidence explicitly score_eligible=false; excerpt candidates not to be fed as verified numbers; opened contract/historical evidence not equivalent to current payment/redemption.",
+    "No new current-window confirmed event; Ford recall additional candidate cross-source, not duplicate.",
+    "Do not treat audit as replacement for original snapshot or update scheduled manifest.",
+    "Actual queries listed; association of every result with individual search query not fully retained. No assurance of exhaustive coverage."
+  ],
+  "next_gate": "Repeat scheduled search using new profile, verify actual source-body access and coverage; then build read-only Python diagnostic."
+}
