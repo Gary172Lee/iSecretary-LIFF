@@ -1,0 +1,409 @@
+{
+  "type": "USPreferredStockNewsAlertSnapshot",
+  "schema_version": "1.0",
+  "purpose": "poc_only",
+  "production_eligible": false,
+  "run_id": "20261212_063224",
+  "generated_at_taipei": "2026-12-12T06:33:35+08:00",
+  "profile_blob_sha": "aad5f44dcbdd2c747af95b3f8c26f4914bbd1ce0",
+  "execution_mode": "POC-DOT-4-TRAVEL-CONTINUATION",
+  "started_at_taipei": "2026-12-12T06:32:24+08:00",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-11",
+  "coverage_status": "COMPLETE",
+  "watchlist_before_blob_sha": "0836982f9d93cb4adfc048e29b869d55f14a455b",
+  "watchlist_after_blob_sha": "cb15de73296bd99485b9714a80ad76388945b92d",
+  "watchlist_checks": [
+    {
+      "watch_id": "UZD:original-notes-treatment",
+      "status": "success",
+      "queries": [
+        "Array original UZD 2069 CUSIP 6.25 December 2026 redemption notice NYSE debt assumption"
+      ],
+      "note": "未查到原 UZD 延息、贖回或債務承擔變動。"
+    },
+    {
+      "watch_id": "OPI:asset-dispositions",
+      "status": "success",
+      "queries": [
+        "Office Properties Income Trust Newmark Hub 1415 Naperville December 11 2026 close property sale"
+      ],
+      "note": "Naperville 物業仍僅查到掛售，未查到成交。"
+    },
+    {
+      "watch_id": "OPI:claims-objection",
+      "status": "success",
+      "queries": [
+        "Office Properties Income Trust SIR Santa Clara 25-90592 December 11 2026 181 182 April 13 2027 claims objection order"
+      ],
+      "note": "查到延長異議期限動議，未查到批准。"
+    },
+    {
+      "watch_id": "F-B:recall-26s84",
+      "status": "success",
+      "queries": [
+        "Ford 26S84 26V782 December 11 2026 actual owner notices letters mailed Ford NHTSA carbon monoxide court",
+        "December 11 2026 Ford 26S84 actual mailed owner notification letter court case December 11 recall 26V782"
+      ],
+      "note": "約 70.4 萬輛召回原訂美國 12/11 起寄初步通知，未查到已寄出或新裁決。"
+    },
+    {
+      "watch_id": "UZD:spectrum-closing",
+      "status": "success",
+      "queries": [
+        "Array Digital T-Mobile remaining spectrum December 11 2026 closing $30 million FCC approved"
+      ],
+      "note": "另一筆 T-Mobile 剩餘頻譜未查到交割。"
+    },
+    {
+      "watch_id": "F-B:cologne-exit",
+      "status": "success",
+      "queries": [
+        "Ford Cologne Niehl plant December 11 2026 closure restructuring new labor talks new charge update"
+      ],
+      "note": "未查到科隆工廠停產時程或支出變動。"
+    },
+    {
+      "watch_id": "UZD:verizon-cband-sale",
+      "status": "success",
+      "queries": [
+        "Array Digital Verizon C-band FCC regulatory filing approval spectrum December 11 2026 1.5 billion"
+      ],
+      "note": "Verizon 頻譜交易未查到新批准或交割。"
+    },
+    {
+      "watch_id": "F-B:recall-26s86",
+      "status": "success",
+      "queries": [
+        "Ford 26S86 26V781 December 11 2026 mailed owner notification letter Transit Explorer recall NHTSA"
+      ],
+      "note": "約 5.6 萬輛召回原訂美國 12/10–12/17 寄初步通知，未查到實寄確認。"
+    },
+    {
+      "watch_id": "BHFAL:post-merger-credit-review",
+      "status": "success",
+      "queries": [
+        "Brighthouse BHFAL rating action December 11 December 10 2026 AM Best Fitch Moody negative review lifted termination"
+      ],
+      "note": "未查到併購終止後的新評等或解除負面觀察。"
+    },
+    {
+      "watch_id": "BHFAL:dec2026-interest",
+      "status": "success",
+      "queries": [
+        "BHFAL Brighthouse 10922N202 December 15 2026 coupon payment notice deferral December 11 2026",
+        "site:sec.gov OR site:brighthousefinancial.com BHFAL defer interest December 15 2026 notes 6.250% Brighthouse notice"
+      ],
+      "note": "未查到延息公告，12/15 合約日未到，不代表已入帳。"
+    }
+  ],
+  "watchlist_changes": [],
+  "targets": [
+    {
+      "ticker": "CTGG",
+      "search_status": "searched",
+      "lanes": [
+        {
+          "name": "critical",
+          "status": "success",
+          "queries": [
+            "Qwest CTGG 2051 Lumen December 11 2026 bonds default missed interest delisting redemption downgrade Nasdaq after:2026-11-27 before:2026-12-12",
+            "Qwest Lumen CTGG December 11 2026 note redemption interest downgrade issuer official site:sec.gov OR site:nasdaq.com OR site:lumen.com"
+          ],
+          "note": "排除舊轉板公告；未查到新的付息、贖回或掛牌異常。"
+        },
+        {
+          "name": "general",
+          "status": "success",
+          "queries": [
+            "Lumen Technologies Qwest latest company announcement December 11 December 10 2026"
+          ],
+          "note": "排除舊轉板公告；未查到新的付息、贖回或掛牌異常。"
+        },
+        {
+          "name": "specific",
+          "status": "success",
+          "queries": [
+            "Qwest Lumen debt exchange refinancing credit rating asset sale December 2026 CTGG after:2026-11-27"
+          ],
+          "note": "排除舊轉板公告；未查到新的付息、贖回或掛牌異常。"
+        }
+      ],
+      "events": []
+    },
+    {
+      "ticker": "BHFAL",
+      "search_status": "searched",
+      "lanes": [
+        {
+          "name": "critical",
+          "status": "success",
+          "queries": [
+            "Brighthouse BHFAL December 11 2026 2058 bonds coupon deferral default redemption delisting downgrade after:2026-11-27 before:2026-12-12"
+          ],
+          "note": "未查到 12/15 延息公告或併購後信評更新。"
+        },
+        {
+          "name": "general",
+          "status": "success",
+          "queries": [
+            "Brighthouse Financial December 11 2026 latest corporate news public announcement strategic potential sale after merger"
+          ],
+          "note": "未查到 12/15 延息公告或併購後信評更新。"
+        },
+        {
+          "name": "specific",
+          "status": "success",
+          "queries": [
+            "Brighthouse Aquarian failed December 11 2026 regulatory sale potential buyers financing credit BHFAL"
+          ],
+          "note": "未查到 12/15 延息公告或併購後信評更新。"
+        }
+      ],
+      "events": [
+        {
+          "title": "12/15 季息將到期",
+          "summary": "未查到延息公告，12/15 合約日未到，不代表已入帳。",
+          "published_at": "2018-09-07",
+          "event_date": "2026-12-15",
+          "urgency": "attention",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "sources": [
+            {
+              "name": "BHFAL SEC 公開說明書",
+              "url": "https://www.sec.gov/Archives/edgar/data/1685040/000119312518268354/d616691d424b2.htm"
+            }
+          ]
+        },
+        {
+          "title": "併購終止後未查到信評更新",
+          "summary": "未查到併購終止後的新評等或解除負面觀察。",
+          "published_at": "2026-12-07",
+          "event_date": "2026-12-07",
+          "urgency": "attention",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "sources": [
+            {
+              "name": "Brighthouse SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/bhf-20261207.htm"
+            },
+            {
+              "name": "AM Best",
+              "url": "https://news.ambest.com/pr/PressContent.aspx?altsrc=2&refnum=37600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "OPI",
+      "search_status": "searched",
+      "lanes": [
+        {
+          "name": "critical",
+          "status": "success",
+          "queries": [
+            "Office Properties Income Trust OPI December 11 2026 new chapter 11 bankruptcy default delisting liquidation after:2026-11-27 before:2026-12-12",
+            "Office Properties Income Trust 0000919574-26-005634 filing date Schedule 13D December 2026 changes voting acquisition OPI"
+          ],
+          "note": "排除舊持股申報，未查到出售成交或新的重整裁定。"
+        },
+        {
+          "name": "general",
+          "status": "success",
+          "queries": [
+            "\"Office Properties Income Trust\" December 11 December 10 2026 latest SEC filings corporate operations news"
+          ],
+          "note": "排除舊持股申報，未查到出售成交或新的重整裁定。"
+        },
+        {
+          "name": "specific",
+          "status": "success",
+          "queries": [
+            "Office Properties Income Trust December 11 December 10 2026 secured debt asset sale lease loan refinancing"
+          ],
+          "note": "排除舊持股申報，未查到出售成交或新的重整裁定。"
+        }
+      ],
+      "events": [
+        {
+          "title": "Naperville 物業掛售，未查到成交",
+          "summary": "經紀商公告為掛售，未查到成交。",
+          "published_at": "2026-12-01",
+          "event_date": null,
+          "urgency": "attention",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "sources": [
+            {
+              "name": "Newmark 經紀商公告",
+              "url": "https://www.nmrk.com/insights/press-releases/newmark-selected-to-market-hub-1415-a-nearly-740-000-sf-office-complex-in-naperville-illinois-for-sale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "AXS-E",
+      "search_status": "searched",
+      "lanes": [
+        {
+          "name": "critical",
+          "status": "success",
+          "queries": [
+            "AXIS Capital AXS-PE Series E December 11 2026 dividend suspension redemption delisting rating downgrade after:2026-11-27 before:2026-12-12"
+          ],
+          "note": "未查到停止配息或贖回；沿用已公告配息。"
+        },
+        {
+          "name": "general",
+          "status": "success",
+          "queries": [
+            "AXIS Capital press release company leadership December 11 December 10 2026"
+          ],
+          "note": "未查到停止配息或贖回；沿用已公告配息。"
+        },
+        {
+          "name": "specific",
+          "status": "success",
+          "queries": [
+            "AXIS Capital Series E dividend call December 11 December 2026 rating catastrophe loss preferred capital"
+          ],
+          "note": "未查到停止配息或贖回；沿用已公告配息。"
+        }
+      ],
+      "events": [
+        {
+          "title": "Series E 既有季度配息",
+          "summary": "每存託股 US$0.34375，預定 2027/01/15 配發。",
+          "published_at": "2026-12-03",
+          "event_date": "2027-01-15",
+          "urgency": "routine",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "sources": [
+            {
+              "name": "AXIS 公司公告",
+              "url": "https://rss.globenewswire.com/news-release/2026/12/03/3415276/0/en/axis-capital-declares-quarterly-dividends-and-announces-new-share-repurchase-authorization.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "F-B",
+      "search_status": "searched",
+      "lanes": [
+        {
+          "name": "critical",
+          "status": "success",
+          "queries": [
+            "Ford FPRB 6.2 2059 note December 11 2026 bond redemption missed interest default bankruptcy delisting credit after:2026-11-27 before:2026-12-12"
+          ],
+          "note": "召回通知實寄及訴訟新裁決尚未查到，未查到債券付息異常。"
+        },
+        {
+          "name": "general",
+          "status": "success",
+          "queries": [
+            "Ford Motor December 11 2026 Ford corporate news announcement recalls investment December 11"
+          ],
+          "note": "召回通知實寄及訴訟新裁決尚未查到，未查到債券付息異常。"
+        },
+        {
+          "name": "specific",
+          "status": "success",
+          "queries": [
+            "Ford Motor Ford Credit December 11 2026 credit rating debt Ford warranty liquidity cash financing"
+          ],
+          "note": "召回通知實寄及訴訟新裁決尚未查到，未查到債券付息異常。"
+        }
+      ],
+      "events": [
+        {
+          "title": "約 70.4 萬輛召回預定 12/11 寄初步通知",
+          "summary": "約 70.4 萬輛召回原訂美國 12/11 起寄初步通知，未查到已寄出或新裁決。",
+          "published_at": "2026-12-01",
+          "event_date": "2026-12-11",
+          "urgency": "attention",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "sources": [
+            {
+              "name": "NHTSA 26V782",
+              "url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V782-7834.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "title": "約 5.6 萬輛召回未確認寄件",
+          "summary": "約 5.6 萬輛召回原訂美國 12/10–12/17 寄初步通知，未查到實寄確認。",
+          "published_at": "2026-11-24",
+          "event_date": "2026-12-10",
+          "urgency": "attention",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "sources": [
+            {
+              "name": "NHTSA 26V781",
+              "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V781-7294.pdf#page=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "UZD",
+      "search_status": "searched",
+      "lanes": [
+        {
+          "name": "critical",
+          "status": "success",
+          "queries": [
+            "Array Digital Infrastructure NYSE UZD 2069 December 11 2026 notes default missed interest redemption delisting issuer change after:2026-11-27 before:2026-12-12"
+          ],
+          "note": "未查到兩筆待售頻譜交割或原券條款異動。"
+        },
+        {
+          "name": "general",
+          "status": "success",
+          "queries": [
+            "Array Digital Infrastructure December 11 2026 corporate news Array TDS corporate releases"
+          ],
+          "note": "未查到兩筆待售頻譜交割或原券條款異動。"
+        },
+        {
+          "name": "specific",
+          "status": "success",
+          "queries": [
+            "Array Digital UZD T-Mobile remaining $30 million spectrum disposal close December 11 2026 original bonds redemption trustee"
+          ],
+          "note": "未查到兩筆待售頻譜交割或原券條款異動。"
+        }
+      ],
+      "events": [
+        {
+          "title": "Verizon 頻譜交易尚待交割",
+          "summary": "兩方公告明列待審批，未查到交割或原券條款異動。",
+          "published_at": "2026-12-07",
+          "event_date": "2026-12-04",
+          "urgency": "attention",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "sources": [
+            {
+              "name": "Array SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000054/ad-20261204.htm"
+            },
+            {
+              "name": "Verizon 公告",
+              "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
