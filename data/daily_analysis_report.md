@@ -1,22 +1,22 @@
 # 盤後選股分析
 
-> 報告狀態：**完成**｜產生時間：2026-12-16 14:22:58（Asia/Taipei）
+> 報告狀態：**完成**｜產生時間：2026-12-17 14:22:26（Asia/Taipei）
 
 ## 1. 今日結論
 
 **今日無可直接買進標的。**
-Raw候選 62 檔；舊路徑退役觀察 0 檔；新假設v2.1預先登記觀察 0 檔。
+Raw候選 40 檔；舊路徑退役觀察 0 檔；新假設v2.1預先登記觀察 0 檔。
 Full Validation已由使用者暫緩，不會自動執行，也不會耗用七年驗證的Actions額度。
-Swing Buy 20D：2 檔合格；依 Extension Momentum 作第二層排序，v4.0 Gate 不變。
-Swing Buy 20D：候選池 2；正式 Buy Now 0。正式名單以現價 Forward Entry Edge 為準。
-Deep Recovery v2：2 檔評估候選；v1 strict 同日對照 0 檔；均不是BuyNow。
+Swing Buy 20D：3 檔合格；依 Extension Momentum 作第二層排序，v4.0 Gate 不變。
+Swing Buy 20D：候選池 3；正式 Buy Now 0。正式名單以現價 Forward Entry Edge 為準。
+Deep Recovery v2：7 檔評估候選；v1 strict 同日對照 0 檔；均不是BuyNow。
 
 ## 2. 資料日期、版本、工具讀取結果、P0安全與歷史來源稽核
 
 - 報告版本：`daily_after_market_report_v6_deep_recovery_transition_v2`
-- 產生時間：2026-12-16 14:22:58（Asia/Taipei）
-- latest_indicators：2026-12-16 14:22:34
-- gate_diagnostics：2026-12-16 14:22:50
+- 產生時間：2026-12-17 14:22:26（Asia/Taipei）
+- latest_indicators：2026-12-17 14:22:02
+- gate_diagnostics：2026-12-17 14:22:17
 - 資料為今日：是
 - 策略與引擎版本相容：是
 - Diagnostic版本：`gate_diagnostics_v21_swing_buy_20d`
@@ -45,8 +45,10 @@ Deep Recovery v2：2 檔評估候選；v1 strict 同日對照 0 檔；均不是B
 核心目標：找『以今天現價買進，未來5～20交易日仍有足夠獲利空間』，不是找最近漲最強的股票。
 - v4.0 qualified 只作候選池；Direct Buy真值與v4.0 Gate不變。
 - Extension Momentum 降為 15% 輔助；最終正式 Swing 買進名單只接受 `swing_forward_entry_decision=BuyNow`。
-- 今日候選池：2；Buy Now：0；Wait Pullback：0；Reject：2。
+- 今日候選池：3；Buy Now：0；Wait Pullback：1；Reject：2。
 **今日 Buy Now = 0 檔。寧可沒有標的，也不把已過度延伸的強勢股當成現在可追價。**
+**Wait Pullback（股票可強，但現價不是好買點；不列正式買進）**
+- 2345 智邦｜**Wait Pullback**：現價進場優勢 39.04；剩餘空間 10.0%；Forward RR 1.43；Pullback參考 1640.00；原因：entry_quality_below_7、extension_from_sma20_above_12pct、forward_entry_edge_score_below_80、forward_rr_below_1_8。
 - Forward Entry policy：`swing_forward_entry_edge_v1`。
 - 驗證狀態：not_evaluable_until_completed_buy_now_30；以每次 BuyNow 當日現價固定為D0，驗證T+20報酬、MFE、勝率與先停損率。
 
@@ -57,15 +59,20 @@ Deep Recovery v2：2 檔評估候選；v1 strict 同日對照 0 檔；均不是B
 - v2 不再要求『目前價格仍低於63D高點30%』；因此真正回升到 -29%、-25% 等位置的股票不會只因復甦本身而被淘汰。
 - 仍維持 WeakUp 以上、Extension ≥55、Candidate Score ≥60；沒有降低分數或趨勢門檻。
 - 一旦完全收復事件高點，視為 recovery transition 已完成，不再列入本池。
-- 今日 v2 評估候選：2 檔；v1 strict 同日對照：0 檔。
-- **2345 智邦｜Deep Recovery v2**：現價 1700.00；事件高點 2130.00（2026-10-12）；事件低點 1230.00（2026-11-20）；事件最大回撤 -42.3%；目前距事件高點 -20.2%；自低點回升 +38.2%；復甦進度 52.2%；Recovery ModerateUp；延伸動能 71.0／Moderate；候選分 74.30／RecoveryReady；題材 `network_optical/networking`；基本面/消息面：待ChatGPT排程即時健康審核。
-- **8050 廣積｜Deep Recovery v2**：現價 55.40；事件高點 67.10（2026-10-14）；事件低點 46.15（2026-11-20）；事件最大回撤 -31.2%；目前距事件高點 -17.4%；自低點回升 +20.0%；復甦進度 44.2%；Recovery ModerateUp；延伸動能 69.0／Moderate；候選分 69.70／RecoveryEmerging；題材 `computer_peripheral`；基本面/消息面：待ChatGPT排程即時健康審核。
+- 今日 v2 評估候選：7 檔；v1 strict 同日對照：0 檔。
+- **8050 廣積｜Deep Recovery v2**：現價 59.10；事件高點 67.10（2026-10-14）；事件低點 46.15（2026-11-20）；事件最大回撤 -31.2%；目前距事件高點 -11.9%；自低點回升 +28.1%；復甦進度 61.8%；Recovery ModerateUp；延伸動能 89.0／Strong；候選分 79.70／RecoveryReady；題材 `computer_peripheral`；基本面/消息面：待ChatGPT排程即時健康審核。
+- **2345 智邦｜Deep Recovery v2**：現價 1830.00；事件高點 2130.00（2026-10-12）；事件低點 1230.00（2026-11-20）；事件最大回撤 -42.3%；目前距事件高點 -14.1%；自低點回升 +48.8%；復甦進度 66.7%；Recovery ModerateUp；延伸動能 82.0／Strong；候選分 79.60／RecoveryReady；題材 `network_optical/networking`；基本面/消息面：待ChatGPT排程即時健康審核。
+- **3260 威剛｜Deep Recovery v2**：現價 313.00；事件高點 399.50（2026-09-16）；事件低點 235.50（2026-11-20）；事件最大回撤 -41.1%；目前距事件高點 -21.7%；自低點回升 +32.9%；復甦進度 47.3%；Recovery WeakUp；延伸動能 75.0／Strong；候選分 71.00／RecoveryReady；題材 `semiconductor`；基本面/消息面：待ChatGPT排程即時健康審核。
+- **3443 創意｜Deep Recovery v2**：現價 6895.00；事件高點 8610.00（2026-11-13）；事件低點 5070.00（2026-11-25）；事件最大回撤 -41.1%；目前距事件高點 -19.9%；自低點回升 +36.0%；復甦進度 51.6%；Recovery WeakUp；延伸動能 62.0／Moderate；候選分 67.10／RecoveryEmerging；題材 `semiconductor/asic`；基本面/消息面：待ChatGPT排程即時健康審核。
+- **3035 智原｜Deep Recovery v2**：現價 192.50；事件高點 231.50（2026-10-29）；事件低點 156.00（2026-11-20）；事件最大回撤 -32.6%；目前距事件高點 -16.8%；自低點回升 +23.4%；復甦進度 48.3%；Recovery WeakUp；延伸動能 62.0／Moderate；候選分 67.10／RecoveryEmerging；題材 `semiconductor/asic`；基本面/消息面：待ChatGPT排程即時健康審核。
+- **2347 聯強｜Deep Recovery v2**：現價 74.90；事件高點 103.00（2026-10-16）；事件低點 69.50（2026-11-20）；事件最大回撤 -32.5%；目前距事件高點 -27.3%；自低點回升 +7.8%；復甦進度 16.1%；Recovery WeakUp；延伸動能 66.0／Moderate；候選分 64.30／RecoveryEmerging；題材 `computer_peripheral`；基本面/消息面：待ChatGPT排程即時健康審核。
+- **3529 力旺｜Deep Recovery v2**：現價 3210.00；事件高點 3305.00（2026-09-23）；事件低點 1800.00（2026-11-20）；事件最大回撤 -45.5%；目前距事件高點 -2.9%；自低點回升 +78.3%；復甦進度 93.7%；Recovery ModerateUp；延伸動能 57.0／Moderate；候選分 63.10／RecoveryEmerging；題材 `semiconductor/asic`；基本面/消息面：待ChatGPT排程即時健康審核。
 **Near Miss / 第一失敗 Gate：**
-- 6274 台燿｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -68.9%；目前距事件高點 -68.0%；自低點回升 +3.1%；Trend=NotUp；Extension=未載明；Score=未載明。
-- 3532 台勝科｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -68.1%；目前距事件高點 -66.5%；自低點回升 +5.2%；Trend=NotUp；Extension=未載明；Score=未載明。
-- 8046 南電｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -67.9%；目前距事件高點 -66.6%；自低點回升 +4.0%；Trend=NotUp；Extension=未載明；Score=未載明。
-- 3189 景碩｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -64.6%；目前距事件高點 -63.1%；自低點回升 +4.4%；Trend=NotUp；Extension=未載明；Score=未載明。
-- 6488 環球晶｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -63.7%；目前距事件高點 -57.9%；自低點回升 +16.0%；Trend=NotUp；Extension=未載明；Score=未載明。
+- 6274 台燿｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -68.9%；目前距事件高點 -64.8%；自低點回升 +13.4%；Trend=NotUp；Extension=未載明；Score=未載明。
+- 3532 台勝科｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -68.1%；目前距事件高點 -63.2%；自低點回升 +15.6%；Trend=NotUp；Extension=未載明；Score=未載明。
+- 8046 南電｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -67.9%；目前距事件高點 -64.2%；自低點回升 +11.5%；Trend=NotUp；Extension=未載明；Score=未載明。
+- 3189 景碩｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -64.6%；目前距事件高點 -59.4%；自低點回升 +14.8%；Trend=NotUp；Extension=未載明；Score=未載明。
+- 6488 環球晶｜第一失敗 Gate=`weakup_gate_not_met`；事件回撤 -63.7%；目前距事件高點 -56.1%；自低點回升 +20.7%；Trend=NotUp；Extension=未載明；Score=未載明。
 - 基本面 Healthy/Caution/Risk 與 News Risk Low/Medium/High 不在 scanner 杜撰，交由 ChatGPT 排程依當日官方/可靠來源即時補充。
 
 ## 4. 舊Confirmed Breakout退役觀察
@@ -94,55 +101,54 @@ Deep Recovery v2：2 檔評估候選；v1 strict 同日對照 0 檔；均不是B
 - Universe：125
 - Volume通過：98
 - PA成功：98
-- Raw候選：62
+- Raw候選：40
 - 正式Direct Buy：0
 - 研究退役觀察：0
 - 新假設候選：0
 - 主要排除原因：
-  - Tradeable Second Leg path 未通過：型態與分數品質：43檔
-  - Tradeable Second Leg path 未通過：合法突破情境：43檔
-  - Tradeable Second Leg path 未通過：突破跟隨：43檔
-  - Tradeable Second Leg path 未通過：對手方被困：43檔
-  - Tradeable Second Leg path 未通過：True Breakout 品質：43檔
-  - Tradeable Second Leg path 未通過：可交易第二段：43檔
-  - Tradeable Second Leg path 未通過：做多方向一致：42檔
-  - Tradeable Second Leg path 未通過：進場確認：39檔
+  - Tradeable Second Leg path 未通過：做多方向一致：33檔
+  - Tradeable Second Leg path 未通過：型態與分數品質：33檔
+  - Tradeable Second Leg path 未通過：進場確認：33檔
+  - Tradeable Second Leg path 未通過：合法突破情境：33檔
+  - Tradeable Second Leg path 未通過：突破跟隨：33檔
+  - Tradeable Second Leg path 未通過：對手方被困：33檔
+  - Tradeable Second Leg path 未通過：True Breakout 品質：33檔
+  - Tradeable Second Leg path 未通過：可交易第二段：33檔
 - Candidate Stage：
-  - setup_observation：62
+  - setup_observation：40
 
 ## 8. True Breakout／Follow-through／停損與no-add風險
 
 - True Breakout：
-  - Low：91
-  - Unknown：26
+  - Low：94
+  - Unknown：23
   - Medium：7
   - High：1
 - Follow-through：
-  - Poor：77
-  - Unknown：26
-  - StrongImmediate：14
-  - None：6
-  - DelayedStrong：1
+  - Poor：92
+  - Unknown：23
+  - None：4
+  - StrongImmediate：3
+  - DelayedStrong：2
   - WeakButAcceptable：1
 - Second Leg Trap：
-  - True：61
-  - False：1
+  - True：40
 - Stop Execution Blocker：
-  - False：99
-  - Unknown：26
-- 候選資料中的no-add guardrail：81檔；停損執行阻擋：0檔。
+  - False：102
+  - Unknown：23
+- 候選資料中的no-add guardrail：60檔；停損執行阻擋：0檔。
 - no-add=true時，任何pullback zone只可作`observation_only`，不得作買點或加碼點。
-- **3324 雙鴻｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 27.00；RR 3.41；目標 180.38%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
-- **2890 永豐金｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 27.00；RR 3.46；目標 61.18%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
-- **2385 群光｜不可買**：階段 `setup_observation`；類型 `confirmed_breakout`；分數 未載明；RR 7.82；目標 未載明；原因：Confirmed Breakout path 未通過：做多方向一致 | Confirmed Breakout path 未通過：型態與分數品質 | Confirmed Breakout path 未通過：進場確認 | Confirmed Breakout path 未通過：目標報酬至少 10% | Confirmed Breakout path 未通過：合法突破情境 | Confirmed Breakout path 未通過：突破跟隨 | Confirmed Breakout path 未通過：對手方被困 | Confirmed Breakout path 未通過：突破進場許可 | Confirmed Breakout path 未通過：True Breakout 品質
-- **3081 聯亞｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 0.00；RR 1.35；目標 160.56%；原因：Tradeable Second Leg path 未通過：資料、流動性與滑價 | Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：風險報酬比至少 1.5 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
-- **2049 上銀｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 0.00；RR 1.24；目標 47.68%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：風險報酬比至少 1.5 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
+- **2395 研華｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 未載明；RR 3.72；目標 未載明；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：目標報酬至少 10% | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
+- **3105 穩懋｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 0.00；RR 未載明；目標 32.05%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：風險報酬比至少 1.5 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
+- **3529 力旺｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 未載明；RR 2.79；目標 未載明；原因：Tradeable Second Leg path 未通過：資料、流動性與滑價 | Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：目標報酬至少 10% | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
+- **2412 中華電｜不可買**：階段 `setup_observation`；類型 `confirmed_breakout`；分數 未載明；RR 1.70；目標 未載明；原因：Confirmed Breakout path 未通過：做多方向一致 | Confirmed Breakout path 未通過：型態與分數品質 | Confirmed Breakout path 未通過：進場確認 | Confirmed Breakout path 未通過：目標報酬至少 10% | Confirmed Breakout path 未通過：突破進場許可
+- **2609 陽明｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 0.00；RR 未載明；目標 18.57%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：風險報酬比至少 1.5 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
 
 ## 9. 最值得追蹤1～3檔
 
-- **3324 雙鴻｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 27.00；RR 3.41；目標 180.38%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
-- **2890 永豐金｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 27.00；RR 3.46；目標 61.18%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
-- **2385 群光｜不可買**：階段 `setup_observation`；類型 `confirmed_breakout`；分數 未載明；RR 7.82；目標 未載明；原因：Confirmed Breakout path 未通過：做多方向一致 | Confirmed Breakout path 未通過：型態與分數品質 | Confirmed Breakout path 未通過：進場確認 | Confirmed Breakout path 未通過：目標報酬至少 10% | Confirmed Breakout path 未通過：合法突破情境 | Confirmed Breakout path 未通過：突破跟隨 | Confirmed Breakout path 未通過：對手方被困 | Confirmed Breakout path 未通過：突破進場許可 | Confirmed Breakout path 未通過：True Breakout 品質
+- **2395 研華｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 未載明；RR 3.72；目標 未載明；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：目標報酬至少 10% | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
+- **3105 穩懋｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 0.00；RR 未載明；目標 32.05%；原因：Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：風險報酬比至少 1.5 | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
+- **3529 力旺｜不可買**：階段 `setup_observation`；類型 `tradeable_second_leg`；分數 未載明；RR 2.79；目標 未載明；原因：Tradeable Second Leg path 未通過：資料、流動性與滑價 | Tradeable Second Leg path 未通過：做多方向一致 | Tradeable Second Leg path 未通過：型態與分數品質 | Tradeable Second Leg path 未通過：進場確認 | Tradeable Second Leg path 未通過：目標報酬至少 10% | Tradeable Second Leg path 未通過：合法突破情境 | Tradeable Second Leg path 未通過：突破跟隨 | Tradeable Second Leg path 未通過：對手方被困 | Tradeable Second Leg path 未通過：True Breakout 品質 | Tradeable Second Leg path 未通過：可交易第二段
 本節全部是觀察資料，逐檔均為**不可買**，不得替代正式Direct Buy。
 
 ## 10. Performance Summary、Smoke限制與Full Validation狀態
