@@ -1,6 +1,6 @@
 {
   "schema_version": "candidate_provenance_history_v1",
-  "generated_at": "2026-12-24T14:23:43+08:00",
+  "generated_at": "2026-12-25T14:22:44+08:00",
   "timezone": "Asia/Taipei",
   "source_system": "fetch_and_filter",
   "retention_policy_version": "candidate_provenance_inactive_history_v1",
@@ -19,7 +19,7 @@
       "stock_code": "1519",
       "stock_name": "華城",
       "symbol": null,
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -38,11 +38,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/swing_buy_20d_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:32",
+          "source_updated_at": "2026-12-25 14:22:33",
           "first_seen": "2026-08-25T14:23:01+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:1519|swing_v40|v4.0_Swing_Buy_20D|2026-12-24"
+          "candidate_event_key": "TW:1519|swing_v40|v4.0_Swing_Buy_20D|2026-12-25"
         },
         {
           "source_strategy": "swing_v40",
@@ -286,6 +286,29 @@
           "currently_active": false,
           "candidate_event_key": "TW:1519|swing_v40|v4.0_Swing_Buy_20D|2026-12-22",
           "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "swing_v40",
+          "source_role": "formal_candidate",
+          "source_policy_version": "v4.0_Swing_Buy_20D",
+          "source_scanner_version": "swing_buy_20d_scanner_v40",
+          "candidate_status": "swing_accumulation_ready",
+          "candidate_score": 71.1,
+          "decision": "WaitPullback",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "20日趨勢與均線結構偏多",
+            "個股相對大盤／產業具領先強度",
+            "量價動能改善且收盤位置健康"
+          ],
+          "risk_flags": [],
+          "source_file": "data/swing_buy_20d_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:32",
+          "first_seen": "2026-08-25T14:23:01+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:1519|swing_v40|v4.0_Swing_Buy_20D|2026-12-24",
+          "archive_role": "historical_machine_discovery"
         }
       ],
       "context_states": {
@@ -310,7 +333,7 @@
       "stock_code": "2301",
       "stock_name": "光寶科",
       "symbol": "2301.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -333,11 +356,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-02T14:22:35+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2301|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:2301|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_3m",
@@ -475,6 +498,33 @@
           "last_seen": "2026-12-22T14:23:47+08:00",
           "currently_active": false,
           "candidate_event_key": "TW:2301|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-22",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryReady",
+          "candidate_score": 73.9,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -41.5%",
+            "目前距事件高點 -28.3%",
+            "自事件低點回升 +22.5%",
+            "Recovery Trend=ModerateUp",
+            "Extension=63.0/Moderate",
+            "已回升穿越舊版目前回撤-30%門檻",
+            "近期低點墊高"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-02T14:22:35+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2301|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
           "archive_role": "historical_machine_discovery"
         },
         {
@@ -712,7 +762,7 @@
       "stock_code": "2324",
       "stock_name": "仁寶",
       "symbol": "2324.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -733,11 +783,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_3m_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:40",
+          "source_updated_at": "2026-12-25 14:22:40",
           "first_seen": "2026-12-22T14:23:47+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2324|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24"
+          "candidate_event_key": "TW:2324|deep_recovery_3m|deep_recovery_3m_v1|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -759,11 +809,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-22T14:23:47+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2324|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:2324|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_3m",
@@ -791,6 +841,31 @@
           "archive_role": "historical_machine_discovery"
         },
         {
+          "source_strategy": "deep_recovery_3m",
+          "source_role": "formal_candidate",
+          "source_policy_version": "deep_recovery_3m_v1",
+          "source_scanner_version": "deep_recovery_3m_scanner_v1",
+          "candidate_status": "RecoveryEmerging",
+          "candidate_score": 66.6,
+          "decision": "ObserveEarlyRecovery",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D最高收盤回撤 -31.5%",
+            "Recovery Trend=WeakUp",
+            "Extension=67.0/Moderate",
+            "近期低點墊高",
+            "相對大盤強度改善"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_3m_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:40",
+          "first_seen": "2026-12-22T14:23:47+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2324|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
           "source_strategy": "deep_recovery_transition_v2",
           "source_role": "formal_evaluation_candidate",
           "source_policy_version": "deep_recovery_transition_v2",
@@ -815,6 +890,33 @@
           "last_seen": "2026-12-22T14:23:47+08:00",
           "currently_active": false,
           "candidate_event_key": "TW:2324|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-22",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryEmerging",
+          "candidate_score": 66.6,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -38.5%",
+            "目前距事件高點 -31.5%",
+            "自事件低點回升 +11.3%",
+            "Recovery Trend=WeakUp",
+            "Extension=67.0/Moderate",
+            "近期低點墊高",
+            "相對大盤強度改善"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-22T14:23:47+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2324|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
           "archive_role": "historical_machine_discovery"
         },
         {
@@ -992,7 +1094,7 @@
       "stock_code": "2352",
       "stock_name": "佳世達",
       "symbol": "2352.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -1016,11 +1118,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-04T14:22:34+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2352|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:2352|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -1130,6 +1232,34 @@
           "currently_active": false,
           "candidate_event_key": "TW:2352|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-23",
           "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryReady",
+          "candidate_score": 74.4,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -30.2%",
+            "目前距事件高點 -19.4%",
+            "自事件低點回升 +15.5%",
+            "Recovery Trend=ModerateUp",
+            "Extension=78.0/Strong",
+            "已回升穿越舊版目前回撤-30%門檻",
+            "近期低點墊高",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-04T14:22:34+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2352|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
+          "archive_role": "historical_machine_discovery"
         }
       ],
       "context_states": {
@@ -1152,7 +1282,7 @@
       "stock_code": "2376",
       "stock_name": "技嘉",
       "symbol": "2376.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -1174,11 +1304,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_3m_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:40",
+          "source_updated_at": "2026-12-25 14:22:40",
           "first_seen": "2026-12-22T14:23:47+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2376|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24"
+          "candidate_event_key": "TW:2376|deep_recovery_3m|deep_recovery_3m_v1|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -1201,11 +1331,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-22T14:23:47+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2376|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:2376|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_3m",
@@ -1234,6 +1364,32 @@
           "archive_role": "historical_machine_discovery"
         },
         {
+          "source_strategy": "deep_recovery_3m",
+          "source_role": "formal_candidate",
+          "source_policy_version": "deep_recovery_3m_v1",
+          "source_scanner_version": "deep_recovery_3m_scanner_v1",
+          "candidate_status": "RecoveryEmerging",
+          "candidate_score": 60.4,
+          "decision": "ObserveEarlyRecovery",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D最高收盤回撤 -38.0%",
+            "Recovery Trend=WeakUp",
+            "Extension=58.0/Moderate",
+            "近期低點墊高",
+            "相對大盤強度改善",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_3m_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:40",
+          "first_seen": "2026-12-22T14:23:47+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2376|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
           "source_strategy": "deep_recovery_transition_v2",
           "source_role": "formal_evaluation_candidate",
           "source_policy_version": "deep_recovery_transition_v2",
@@ -1259,6 +1415,34 @@
           "last_seen": "2026-12-22T14:23:47+08:00",
           "currently_active": false,
           "candidate_event_key": "TW:2376|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-22",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryEmerging",
+          "candidate_score": 60.4,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -47.5%",
+            "目前距事件高點 -38.0%",
+            "自事件低點回升 +18.1%",
+            "Recovery Trend=WeakUp",
+            "Extension=58.0/Moderate",
+            "近期低點墊高",
+            "相對大盤強度改善",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-22T14:23:47+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2376|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
           "archive_role": "historical_machine_discovery"
         },
         {
@@ -1410,7 +1594,7 @@
       "stock_code": "2377",
       "stock_name": "微星",
       "symbol": "2377.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -1434,11 +1618,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-21T14:22:23+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2377|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:2377|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -1520,6 +1704,34 @@
           "last_seen": "2026-12-23T14:23:01+08:00",
           "currently_active": false,
           "candidate_event_key": "TW:2377|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-23",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryEmerging",
+          "candidate_score": 65.5,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -32.3%",
+            "目前距事件高點 -24.0%",
+            "自事件低點回升 +12.3%",
+            "Recovery Trend=ModerateUp",
+            "Extension=65.0/Moderate",
+            "已回升穿越舊版目前回撤-30%門檻",
+            "近期低點墊高",
+            "相對大盤強度改善"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-21T14:22:23+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2377|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
           "archive_role": "historical_machine_discovery"
         },
         {
@@ -1759,7 +1971,7 @@
       "stock_code": "2439",
       "stock_name": "美律",
       "symbol": "2439.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -1783,11 +1995,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-22T14:23:47+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:2439|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:2439|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -1844,6 +2056,34 @@
           "currently_active": false,
           "candidate_event_key": "TW:2439|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-23",
           "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryReady",
+          "candidate_score": 75.1,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -37.0%",
+            "目前距事件高點 -25.9%",
+            "自事件低點回升 +17.5%",
+            "Recovery Trend=ModerateUp",
+            "Extension=77.0/Strong",
+            "已回升穿越舊版目前回撤-30%門檻",
+            "近期低點墊高",
+            "相對大盤強度改善"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-22T14:23:47+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:2439|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
+          "archive_role": "historical_machine_discovery"
         }
       ],
       "context_states": {
@@ -1866,7 +2106,7 @@
       "stock_code": "3260",
       "stock_name": "威剛",
       "symbol": "3260.TWO",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -1890,11 +2130,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-01T14:24:22+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:3260|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:3260|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_3m",
@@ -2140,6 +2380,34 @@
           "archive_role": "historical_machine_discovery"
         },
         {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryLeading",
+          "candidate_score": 83.9,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -38.5%",
+            "目前距事件高點 -11.7%",
+            "自事件低點回升 +43.5%",
+            "Recovery Trend=ModerateUp",
+            "Extension=83.0/Strong",
+            "已回升穿越舊版目前回撤-30%門檻",
+            "近期低點墊高",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-01T14:24:22+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:3260|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
           "source_strategy": "swing_v40",
           "source_role": "formal_candidate",
           "source_policy_version": "v4.0_Swing_Buy_20D",
@@ -2230,7 +2498,7 @@
       "stock_code": "4966",
       "stock_name": "譜瑞-KY",
       "symbol": "4966.TWO",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -2252,11 +2520,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_3m_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:40",
+          "source_updated_at": "2026-12-25 14:22:40",
           "first_seen": "2026-12-22T14:23:47+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:4966|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24"
+          "candidate_event_key": "TW:4966|deep_recovery_3m|deep_recovery_3m_v1|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -2279,11 +2547,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-22T14:23:47+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:4966|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:4966|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_3m",
@@ -2334,6 +2602,32 @@
           "last_seen": "2026-12-23T14:23:01+08:00",
           "currently_active": false,
           "candidate_event_key": "TW:4966|deep_recovery_3m|deep_recovery_3m_v1|2026-12-23",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_3m",
+          "source_role": "formal_candidate",
+          "source_policy_version": "deep_recovery_3m_v1",
+          "source_scanner_version": "deep_recovery_3m_scanner_v1",
+          "candidate_status": "RecoveryLeading",
+          "candidate_score": 80.5,
+          "decision": "ObserveEarlyRecovery",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D最高收盤回撤 -32.6%",
+            "Recovery Trend=ModerateUp",
+            "Extension=75.0/Strong",
+            "近期低點墊高",
+            "相對大盤強度改善",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_3m_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:40",
+          "first_seen": "2026-12-22T14:23:47+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:4966|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24",
           "archive_role": "historical_machine_discovery"
         },
         {
@@ -2390,6 +2684,34 @@
           "currently_active": false,
           "candidate_event_key": "TW:4966|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-23",
           "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryLeading",
+          "candidate_score": 80.5,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -40.2%",
+            "目前距事件高點 -32.6%",
+            "自事件低點回升 +12.7%",
+            "Recovery Trend=ModerateUp",
+            "Extension=75.0/Strong",
+            "近期低點墊高",
+            "相對大盤強度改善",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-22T14:23:47+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:4966|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
+          "archive_role": "historical_machine_discovery"
         }
       ],
       "context_states": {
@@ -2421,7 +2743,7 @@
       "stock_code": "5269",
       "stock_name": "祥碩",
       "symbol": "5269.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -2445,11 +2767,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-18T14:22:31+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:5269|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:5269|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -2563,6 +2885,34 @@
           "currently_active": false,
           "candidate_event_key": "TW:5269|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-23",
           "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryLeading",
+          "candidate_score": 85.7,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -33.7%",
+            "目前距事件高點 -12.9%",
+            "自事件低點回升 +31.2%",
+            "Recovery Trend=ModerateUp",
+            "Extension=89.0/Strong",
+            "已回升穿越舊版目前回撤-30%門檻",
+            "近期低點墊高",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-18T14:22:31+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:5269|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
+          "archive_role": "historical_machine_discovery"
         }
       ],
       "context_states": {
@@ -2585,7 +2935,7 @@
       "stock_code": "5483",
       "stock_name": "中美晶",
       "symbol": "5483.TWO",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -2605,11 +2955,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_3m_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:40",
+          "source_updated_at": "2026-12-25 14:22:40",
           "first_seen": "2026-09-18T14:24:18+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:5483|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24"
+          "candidate_event_key": "TW:5483|deep_recovery_3m|deep_recovery_3m_v1|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_transition_v2",
@@ -2630,11 +2980,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-12-01T14:24:22+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:5483|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:5483|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_3m",
@@ -2860,6 +3210,30 @@
           "archive_role": "historical_machine_discovery"
         },
         {
+          "source_strategy": "deep_recovery_3m",
+          "source_role": "formal_candidate",
+          "source_policy_version": "deep_recovery_3m_v1",
+          "source_scanner_version": "deep_recovery_3m_scanner_v1",
+          "candidate_status": "RecoveryEmerging",
+          "candidate_score": 60.9,
+          "decision": "ObserveEarlyRecovery",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D最高收盤回撤 -34.8%",
+            "Recovery Trend=WeakUp",
+            "Extension=58.0/Moderate",
+            "近期低點墊高"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_3m_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:40",
+          "first_seen": "2026-09-18T14:24:18+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:5483|deep_recovery_3m|deep_recovery_3m_v1|2026-12-24",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
           "source_strategy": "deep_recovery_transition_v2",
           "source_role": "formal_evaluation_candidate",
           "source_policy_version": "deep_recovery_transition_v2",
@@ -2994,6 +3368,32 @@
           "archive_role": "historical_machine_discovery"
         },
         {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryEmerging",
+          "candidate_score": 60.9,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -47.8%",
+            "目前距事件高點 -34.8%",
+            "自事件低點回升 +24.8%",
+            "Recovery Trend=WeakUp",
+            "Extension=58.0/Moderate",
+            "近期低點墊高"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-12-01T14:24:22+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:5483|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
           "source_strategy": "swing_v40",
           "source_role": "formal_candidate",
           "source_policy_version": "v4.0_Swing_Buy_20D",
@@ -3095,7 +3495,7 @@
       "stock_code": "6446",
       "stock_name": "藥華藥",
       "symbol": null,
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -3114,11 +3514,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/swing_buy_20d_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:32",
+          "source_updated_at": "2026-12-25 14:22:33",
           "first_seen": "2026-08-25T14:23:01+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:6446|swing_v40|v4.0_Swing_Buy_20D|2026-12-24"
+          "candidate_event_key": "TW:6446|swing_v40|v4.0_Swing_Buy_20D|2026-12-25"
         },
         {
           "source_strategy": "swing_v40",
@@ -3237,6 +3637,29 @@
           "currently_active": false,
           "candidate_event_key": "TW:6446|swing_v40|v4.0_Swing_Buy_20D|2026-12-22",
           "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "swing_v40",
+          "source_role": "formal_candidate",
+          "source_policy_version": "v4.0_Swing_Buy_20D",
+          "source_scanner_version": "swing_buy_20d_scanner_v40",
+          "candidate_status": "swing_accumulation_ready",
+          "candidate_score": 74.18,
+          "decision": "WaitPullback",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "20日趨勢與均線結構偏多",
+            "個股相對大盤／產業具領先強度",
+            "量價動能改善且收盤位置健康"
+          ],
+          "risk_flags": [],
+          "source_file": "data/swing_buy_20d_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:32",
+          "first_seen": "2026-08-25T14:23:01+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:6446|swing_v40|v4.0_Swing_Buy_20D|2026-12-24",
+          "archive_role": "historical_machine_discovery"
         }
       ],
       "context_states": {
@@ -3261,7 +3684,7 @@
       "stock_code": "6669",
       "stock_name": "緯穎",
       "symbol": "6669.TW",
-      "candidate_date": "2026-12-24",
+      "candidate_date": "2026-12-25",
       "candidate_currently_active": true,
       "discovery_sources": [
         {
@@ -3285,11 +3708,11 @@
           ],
           "risk_flags": [],
           "source_file": "data/deep_recovery_transition_v2_candidates.json",
-          "source_updated_at": "2026-12-24 14:23:43",
+          "source_updated_at": "2026-12-25 14:22:44",
           "first_seen": "2026-11-27T14:23:48+08:00",
-          "last_seen": "2026-12-24T14:23:43+08:00",
+          "last_seen": "2026-12-25T14:22:44+08:00",
           "currently_active": true,
-          "candidate_event_key": "TW:6669|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24"
+          "candidate_event_key": "TW:6669|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-25"
         },
         {
           "source_strategy": "deep_recovery_3m",
@@ -3605,6 +4028,34 @@
           "last_seen": "2026-12-22T14:23:47+08:00",
           "currently_active": false,
           "candidate_event_key": "TW:6669|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-22",
+          "archive_role": "historical_machine_discovery"
+        },
+        {
+          "source_strategy": "deep_recovery_transition_v2",
+          "source_role": "formal_evaluation_candidate",
+          "source_policy_version": "deep_recovery_transition_v2",
+          "source_scanner_version": "deep_recovery_transition_scanner_v2",
+          "candidate_status": "RecoveryLeading",
+          "candidate_score": 81.6,
+          "decision": "EvaluateRecoveryTransition",
+          "buy_signal": false,
+          "candidate_reasons": [
+            "63D事件最大回撤 -42.1%",
+            "目前距事件高點 -26.9%",
+            "自事件低點回升 +26.4%",
+            "Recovery Trend=ModerateUp",
+            "Extension=82.0/Strong",
+            "已回升穿越舊版目前回撤-30%門檻",
+            "近期低點墊高",
+            "近5日量能高於20日均量"
+          ],
+          "risk_flags": [],
+          "source_file": "data/deep_recovery_transition_v2_candidates.json",
+          "source_updated_at": "2026-12-24 14:23:43",
+          "first_seen": "2026-11-27T14:23:48+08:00",
+          "last_seen": "2026-12-24T14:23:43+08:00",
+          "currently_active": false,
+          "candidate_event_key": "TW:6669|deep_recovery_transition_v2|deep_recovery_transition_v2|2026-12-24",
           "archive_role": "historical_machine_discovery"
         },
         {
