@@ -1,0 +1,123 @@
+{
+  "type": "USPreferredStockIntelligence",
+  "schema_version": "1.0",
+  "version": "1.3.8.3.14",
+  "purpose": "production",
+  "production_eligible": true,
+  "mode": "live_daily",
+  "observed_at": "2026-12-29T09:14:37.321720+08:00",
+  "expected_news_date": "2026-12-29",
+  "status": "WARNING",
+  "report_status": "generated",
+  "news": {
+    "run_id": "20261229_063447",
+    "generated_at": "2026-12-29T06:36:29+08:00",
+    "source": "live",
+    "coverage": "COMPLETE",
+    "freshness": "FRESH_CYCLE",
+    "window": [
+      "2026-12-15",
+      "2026-12-28"
+    ]
+  },
+  "market": {
+    "source": "live",
+    "session": "2026-12-28",
+    "expected_session": "2026-12-28",
+    "price_count": 5,
+    "change_count": 5
+  },
+  "warnings": [
+    "六檔行情價格／漲跌有缺漏，未以零值或推算填補。",
+    "應複查的重要議題尚未有本週期成功紀錄：OPI。",
+    "無法讀取選用的執行狀態紀錄；不能確認較新的失敗重跑。"
+  ],
+  "source_blob_shas": {
+    "manifest": "9509e3945b8275b32b0c0c44d5c309a3e2132a27",
+    "snapshot": "4bf2158ee9724c30290b5dce929c6342b8c749e9",
+    "watchlist": "8e7631b248a094cb9468c4f0aa3529da72f793e7",
+    "watchlist_changes": "903784a6ad887249dce3599df584bf7b9fb4bb7a",
+    "quotes": "4439d1557889617bd67adc4519fd1ee56aa80562"
+  },
+  "source_bundle": {
+    "id": "20261229_091437_321720",
+    "manifest_blob_sha": "a9185daadfc0c58c918f8b968a7a1ecc1fe94474",
+    "formal_base_blob_sha": "9a7b7443083807a72a7bd2ded766d3ed84bf6253"
+  },
+  "targets": [
+    {
+      "ticker": "CTGG",
+      "search_status": "searched",
+      "events": []
+    },
+    {
+      "ticker": "BHFAL",
+      "search_status": "searched",
+      "events": []
+    },
+    {
+      "ticker": "OPI",
+      "search_status": "searched",
+      "events": []
+    },
+    {
+      "ticker": "AXS-E",
+      "search_status": "searched",
+      "events": []
+    },
+    {
+      "ticker": "F-B",
+      "search_status": "searched",
+      "events": [
+        {
+          "title": "德國州政府洽談科隆廠址潛在後續利用",
+          "summary": "12/24 WDR及Reuters報導北萊茵-西發利亞州政府與潛在投資企業洽談，Ford科隆廠址可能列入考慮。尚未見Ford正式出售、成交金額或重整費用下修；不能據此認定將取得資金或改善F-B信用。",
+          "published_at": "2026-12-24",
+          "event_date": null,
+          "urgency": "attention",
+          "source_label": "media_report",
+          "novelty": "updated",
+          "display_note": null,
+          "sources": [
+            [
+              "德國公共媒體 WDR／Tagesschau 12/24",
+              "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html"
+            ],
+            [
+              "Reuters 12/24（Euronext 轉載）",
+              "https://live.euronext.com/en/financial-news/germanys-north-rhine-westphalia-discussed-defence-investments-lockheed-rafael"
+            ]
+          ]
+        },
+        {
+          "title": "重要期限：Mustang 26S90召回預計1/4寄出初步通知",
+          "summary": "NHTSA 12/17正式函及現行API仍列約34.3萬輛Mustang氣囊召回，預計2027/1/4起寄初步通知，距台北報告日6天；未確認實寄，永久修復仍開發，非F-B付息期限。",
+          "published_at": "2026-12-17",
+          "event_date": "2027-01-04",
+          "urgency": "attention",
+          "source_label": "official_announcement",
+          "novelty": "ongoing",
+          "display_note": null,
+          "sources": [
+            [
+              "NHTSA 26V814 召回正式函",
+              "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V814-2982.pdf#page=1"
+            ],
+            [
+              "NHTSA 26V814 API",
+              "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V814000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "UZD",
+      "search_status": "searched",
+      "events": []
+    }
+  ],
+  "historical_critical_alerts": [],
+  "quote_policy": "read_verified_rolling_market_quotes_separately",
+  "legacy_metrics": "not_generated"
+}
